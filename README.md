@@ -8,7 +8,81 @@
 >
 > $neuvision-edu 请把“数学卷.jpg”做成两份 PDF。一份去掉手写答案，留给我重练。另一份保留批改痕迹，方便讲评。请把可能误擦的分数线和负号标出来让我复核。
 
-[安装](#安装) · [在 Codex 中使用](#在-codex-中使用) · [命令行示例](#命令行示例) · [检查结果](#检查结果) · [可选功能](#可选功能)
+[处理前后对比](#处理前后对比) · [安装](#安装) · [在 Codex 中使用](#在-codex-中使用) · [命令行示例](#命令行示例) · [检查结果](#检查结果) · [可选功能](#可选功能)
+
+## 处理前后对比
+
+下图均由仓库中的 [`teach.py`](scripts/teach.py) 在 CPU 上实际处理。点击图片可放大查看，处理结果未经手工修图。
+
+### 试卷去手写
+
+<table>
+  <tr><th>处理前 · 作答卷</th><th>处理后 · 重练卷</th></tr>
+  <tr>
+    <td width="50%"><a href="assets/examples/worksheet.png"><img src="assets/examples/worksheet.png" alt="自制四则运算练习，蓝色答案旁有红色批改勾" width="100%"></a></td>
+    <td width="50%"><a href="assets/examples/worksheet-exam.png"><img src="assets/examples/worksheet-exam.png" alt="去手写后的练习卷，保留印刷题干和答题横线，右栏有少量残笔" width="100%"></a></td>
+  </tr>
+</table>
+
+这张自制练习卷用手写体模拟作答。`exam` 模式去除了红色批改勾和大部分蓝色答案，右栏仍有细小残笔，打印前请放大核对。也可以对照[同一张卷的 `exam_guard` 结果](assets/examples/worksheet-guard.png)，看两种模式对数字“9”和“84”的处理差异。
+
+### 彩色笔记扫描
+
+<table>
+  <tr><th>处理前 · 纸面偏暗</th><th>处理后 · 彩色扫描</th></tr>
+  <tr>
+    <td width="50%"><a href="assets/examples/notes.png"><img src="assets/examples/notes.png" alt="光照不均的三角函数笔记，纸面下方有阴影" width="100%"></a></td>
+    <td width="50%"><a href="assets/examples/notes-color.png"><img src="assets/examples/notes-color.png" alt="彩色扫描后纸面变亮，三角形的蓝色边线和红色虚线仍可区分" width="100%"></a></td>
+  </tr>
+</table>
+
+使用 `color` 模式后，纸面下方的阴影变浅，红色辅助线和蓝色三角形仍能区分。原片右侧没有拍全的公式保持原样。
+
+### 双页笔记拆分与透视校正
+
+<table>
+  <tr><th>斜拍原片</th><th>校正左页</th><th>校正右页</th></tr>
+  <tr>
+    <td width="41%"><a href="assets/examples/open-notebook.png"><img src="assets/examples/open-notebook.png" alt="斜拍的双页方格笔记本" width="100%"></a></td>
+    <td width="29%"><a href="assets/examples/notebook-left.png"><img src="assets/examples/notebook-left.png" alt="按左页四角校正后的独立页面" width="100%"></a></td>
+    <td width="30%"><a href="assets/examples/notebook-right.png"><img src="assets/examples/notebook-right.png" alt="按右页四角校正后的独立页面" width="100%"></a></td>
+  </tr>
+</table>
+
+在[页面清单](assets/examples/pages.json)里手动标出左右页的四角，Skill 按页校正并依次导出。书脊附近仍有弯曲，手指挡住的区域无法还原。
+
+### 铅笔草图增强
+
+<table>
+  <tr><th>处理前 · 铅笔草图</th><th>处理后 · 灰度扫描</th></tr>
+  <tr>
+    <td width="50%"><a href="assets/examples/sketch.png"><img src="assets/examples/sketch.png" alt="纸张偏粉的方格笔记，盒子轮廓和尺寸标注较浅" width="100%"></a></td>
+    <td width="50%"><a href="assets/examples/sketch-gray.png"><img src="assets/examples/sketch-gray.png" alt="灰度扫描后盒子轮廓和分数尺寸标注更清晰" width="100%"></a></td>
+  </tr>
+</table>
+
+`gray` 模式减轻了纸面偏色。对照左下角的斜线和分数标注，可以检查浅铅笔线的保留情况。
+
+<details>
+<summary>用仓库里的样张复现以上结果</summary>
+
+按[安装步骤](#安装)配置环境后，在仓库根目录运行。第一条命令的 `exam` 模式还需 `python -m pip install torch safetensors`。仅安装基础依赖时，可从第二条开始。
+
+```bash
+python scripts/teach.py scan assets/examples/worksheet.png --no-crop --mode exam --review --output-dir demo-exam
+python scripts/teach.py scan assets/examples/worksheet.png --no-crop --mode exam_guard --review --output-dir demo-guard
+python scripts/teach.py scan assets/examples/notes.png --no-crop --mode color --output-dir demo-color
+python scripts/teach.py scan --manifest assets/examples/pages.json --output-dir demo-notebook
+python scripts/teach.py scan assets/examples/sketch.png --no-crop --mode gray --output-dir demo-gray
+```
+
+每个输出目录的 `pages/` 下都有逐页 PNG。打开 `review.html` 可复核成品，再次运行时请换一个新的输出目录。
+
+</details>
+
+**照片来源与许可**
+
+[三角函数笔记](https://commons.wikimedia.org/wiki/File:Trigonometry_notes.jpg)由 Davblayn 拍摄，[双页笔记](https://commons.wikimedia.org/wiki/File:Notebook_with_english_handwriting.jpg)由 Lewis Ronald 拍摄，[铅笔草图](https://commons.wikimedia.org/wiki/File:Notebook_diagram_5.jpg)由 Richard Rickert 拍摄。三张原片均来自 Wikimedia Commons，已等比缩小并转为 PNG。三张照片及其上述处理版本均采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 许可。
 
 ## 可以做什么
 
@@ -23,7 +97,7 @@
 
 ## 安装
 
-准备 Git 和 **Python 3.10 或更高版本**。下方示例已在 Windows 和 Python 3.13 环境下使用 CPU 验证。仓库自带扫描和去手写所需的模型，运行这些示例无需另装桌面软件、PyTorch 或 CUDA。图片文字识别需要[另配 OCR](#可选功能)。
+准备 Git 和 **Python 3.10 或更高版本**。下方命令行示例已在 Windows 和 Python 3.13 环境下使用 CPU 验证。仓库自带扫描和去手写所需的模型，使用 `exam_guard` 和 `exam_lite` 无需另装桌面软件、PyTorch 或 CUDA。上方对比图中的 `exam` 和图片文字识别需要[额外依赖](#可选功能)。
 
 ### 1. 下载 Skill 并创建虚拟环境
 
