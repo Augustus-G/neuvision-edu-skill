@@ -1,0 +1,13 @@
+{
+  "reference_index": 3,
+  "accepted_frames": 12,
+  "warnings": [
+    "翻页/动画检测仅为残差规则。请使用同一静态页面的时间片段并检查文字重影。"
+  ],
+  "projection": {
+    "applied": false
+  },
+  "sampled": 14,
+  "start_s": 0.25,
+  "duration_s": 4.5
+}

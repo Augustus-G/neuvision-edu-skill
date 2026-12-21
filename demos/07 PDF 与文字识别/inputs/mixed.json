@@ -1,0 +1,24 @@
+[
+  {
+    "path": "checklist.pdf",
+    "pdf_page": 1
+  },
+  {
+    "path": "lesson.pdf",
+    "pdf_page": 1
+  },
+  {
+    "path": "sideways.png",
+    "rotation": 90,
+    "crop": "none",
+    "mode": "original"
+  },
+  {
+    "path": "lesson.pdf",
+    "pdf_page": 3
+  },
+  {
+    "path": "checklist.pdf",
+    "pdf_page": 1
+  }
+]

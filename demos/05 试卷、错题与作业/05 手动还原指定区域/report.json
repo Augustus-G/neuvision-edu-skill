@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "handwriting": {
+        "model": "NEUVision/InkStudent",
+        "sha256": "ef4e01be27369e018f036c76acc585e37897cfba9071b0738af110acfccbfdd6",
+        "device": "cpu",
+        "weights": "int8",
+        "provider": "CPUExecutionProvider",
+        "threads": 8,
+        "analysis_size_wh": [
+          1500,
+          1000
+        ],
+        "warnings": [
+          "请复核手写与印刷重叠处、公式和图形。"
+        ],
+        "applied": true,
+        "color_cast_compensated": true,
+        "context_size_wh": [
+          1275,
+          850
+        ],
+        "blue_print_protected": false,
+        "mask_fraction": 0.01048,
+        "recovered_ink_pixels": 0,
+        "cleared_fringe_pixels": 53
+      },
+      "mode": "exam_lite",
+      "crop": "none",
+      "corners": null,
+      "warnings": [
+        "请复核手写与印刷重叠处、公式和图形。"
+      ],
+      "input_size_wh": [
+        1440,
+        960
+      ],
+      "output_size_wh": [
+        1440,
+        960
+      ],
+      "inverted": false,
+      "restores": [
+        [
+          0.215,
+          0.29,
+          0.392,
+          0.404
+        ]
+      ],
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.9002
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [
+    "第 1 页  请复核手写与印刷重叠处、公式和图形。"
+  ],
+  "page_workers": 1,
+  "seconds": 1.0161,
+  "verified_pages": 1,
+  "content_check": {
+    "status": "ok",
+    "checked": 1,
+    "total": 1,
+    "issues": [],
+    "seconds": 0.0136,
+    "message": "已逐页核对 1 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "path": "optics.png",
+    "mode": "original",
+    "crop": "none",
+    "question_boxes": [
+      [
+        0.045,
+        0.3,
+        0.96,
+        0.42
+      ],
+      [
+        0.045,
+        0.745,
+        0.96,
+        0.867
+      ]
+    ],
+    "question_lines": [
+      3,
+      6
+    ]
+  }
+]

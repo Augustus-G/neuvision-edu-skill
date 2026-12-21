@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        1460
+      ],
+      "output_size_wh": [
+        986,
+        1200
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.1547
+    },
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        800
+      ],
+      "output_size_wh": [
+        1200,
+        800
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/002.png",
+      "page": 2,
+      "lines": [],
+      "seconds": 0.0995
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 1200,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [],
+  "page_workers": 2,
+  "seconds": 1.1913,
+  "page_check": {
+    "count": 2,
+    "expected": null,
+    "checked": 2,
+    "photos": 2,
+    "issues": []
+  },
+  "verified_pages": 2,
+  "content_check": {
+    "status": "ok",
+    "checked": 2,
+    "total": 2,
+    "issues": [],
+    "seconds": 0.0604,
+    "message": "已逐页核对 2 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

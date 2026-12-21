@@ -1,0 +1,102 @@
+{
+  "pages": [
+    {
+      "mode": "color",
+      "crop": "none",
+      "corners": null,
+      "warnings": [
+        "请对照补拍原片，核对反光区域的文字和公式。"
+      ],
+      "input_size_wh": [
+        870,
+        1240
+      ],
+      "output_size_wh": [
+        870,
+        1240
+      ],
+      "inverted": false,
+      "assistance": {
+        "applied": true,
+        "warnings": [
+          "请对照补拍原片，核对反光区域的文字和公式。"
+        ],
+        "sources": [
+          {
+            "homography": [
+              [
+                1.0304117122592111,
+                0.016774055807662506,
+                -8.570534762140719
+              ],
+              [
+                0.035291838098722605,
+                1.0745676994659021,
+                -19.703318586061226
+              ],
+              [
+                1.324502489883049e-05,
+                5.507397171133691e-05,
+                0.9999900425446446
+              ]
+            ],
+            "inliers": 460,
+            "coverage": 0.9777,
+            "error_px": 0.105,
+            "base_agreement": 0.9975,
+            "source_agreement": 0.9093
+          }
+        ],
+        "regions": [
+          {
+            "box": [
+              0.364367816091954,
+              0.3709677419354839,
+              0.7172413793103448,
+              0.589516129032258
+            ],
+            "source": 1,
+            "pixels": 65073
+          }
+        ],
+        "candidates": 1,
+        "coordinates": "rotated_input",
+        "kind": "glare",
+        "source_count": 1,
+        "pdf_page": null
+      },
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.3104
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [
+    "第 1 页  请对照补拍原片，核对反光区域的文字和公式。"
+  ],
+  "page_workers": 1,
+  "seconds": 0.6575,
+  "verified_pages": 1,
+  "content_check": {
+    "status": "ok",
+    "checked": 1,
+    "total": 1,
+    "issues": [],
+    "seconds": 0.0209,
+    "message": "已逐页核对 1 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

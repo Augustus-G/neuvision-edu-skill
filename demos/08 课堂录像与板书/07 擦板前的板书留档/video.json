@@ -1,0 +1,34 @@
+{
+  "segments": 2,
+  "times": [
+    {
+      "page": 1,
+      "start_s": 1.0,
+      "end_s": 3.5,
+      "captured_s": 3.25,
+      "frame": 39,
+      "source_segment": 1,
+      "accepted_frames": 1,
+      "sample_frames": [
+        39
+      ]
+    },
+    {
+      "page": 2,
+      "start_s": 4.75,
+      "end_s": 6.75,
+      "captured_s": 6.6667,
+      "frame": 80,
+      "source_segment": 2,
+      "accepted_frames": 1,
+      "sample_frames": [
+        80
+      ]
+    }
+  ],
+  "light": false,
+  "board": true,
+  "fusion": false,
+  "sensitivity": null,
+  "ignore_footer": false
+}

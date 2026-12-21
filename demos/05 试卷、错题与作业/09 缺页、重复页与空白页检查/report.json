@@ -1,0 +1,212 @@
+{
+  "pages": [
+    {
+      "mode": "color",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1440,
+        960
+      ],
+      "output_size_wh": [
+        1440,
+        960
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "review": {
+        "quality": {
+          "codes": [],
+          "warnings": [],
+          "sharpness": 0.874,
+          "edge_density": 0.12134,
+          "locations": [],
+          "light": 255,
+          "cut_sides": [],
+          "detail": "normal"
+        },
+        "regions": []
+      },
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.0979
+    },
+    {
+      "mode": "color",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        800
+      ],
+      "output_size_wh": [
+        1200,
+        800
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "review": {
+        "quality": {
+          "codes": [],
+          "warnings": [],
+          "sharpness": 0.89,
+          "edge_density": 0.10834,
+          "locations": [],
+          "light": 255,
+          "cut_sides": [],
+          "detail": "normal"
+        },
+        "regions": []
+      },
+      "image": "pages/002.png",
+      "page": 2,
+      "lines": [],
+      "seconds": 0.0784
+    },
+    {
+      "mode": "color",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        800
+      ],
+      "output_size_wh": [
+        1200,
+        800
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "review": {
+        "quality": {
+          "codes": [],
+          "warnings": [],
+          "sharpness": 0.89,
+          "edge_density": 0.10834,
+          "locations": [],
+          "light": 255,
+          "cut_sides": [],
+          "detail": "normal"
+        },
+        "regions": []
+      },
+      "image": "pages/003.png",
+      "page": 3,
+      "lines": [],
+      "seconds": 0.0815
+    },
+    {
+      "mode": "color",
+      "crop": "none",
+      "corners": null,
+      "warnings": [
+        "画面纹理少或对焦不清，请放大检查笔迹。"
+      ],
+      "input_size_wh": [
+        1200,
+        800
+      ],
+      "output_size_wh": [
+        1200,
+        800
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "review": {
+        "quality": {
+          "codes": [],
+          "warnings": [],
+          "sharpness": 0.0,
+          "edge_density": 0.0,
+          "locations": [],
+          "light": 254,
+          "cut_sides": [],
+          "detail": "low"
+        },
+        "regions": []
+      },
+      "image": "pages/004.png",
+      "page": 4,
+      "lines": [],
+      "seconds": 0.0251
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [
+    "第 4 页  画面纹理少或对焦不清，请放大检查笔迹。"
+  ],
+  "page_workers": 3,
+  "seconds": 0.5135,
+  "page_check": {
+    "count": 4,
+    "expected": 5,
+    "checked": 4,
+    "photos": 4,
+    "issues": [
+      {
+        "kind": "count",
+        "pages": [],
+        "message": "预计 5 页，当前 4 页，请核对总数。"
+      },
+      {
+        "kind": "duplicate",
+        "pages": [
+          2,
+          3
+        ],
+        "message": "第 2、3 页来自同一原页，请核对。"
+      },
+      {
+        "kind": "blank",
+        "pages": [
+          4
+        ],
+        "message": "第 4 页接近空白，请核对。"
+      },
+      {
+        "kind": "gap",
+        "pages": [
+          1,
+          2
+        ],
+        "message": "第 1、2 页之间的文件序号缺少 2，请核对选页。"
+      }
+    ]
+  },
+  "verified_pages": 4,
+  "content_check": {
+    "status": "ok",
+    "checked": 4,
+    "total": 4,
+    "issues": [],
+    "seconds": 0.0252,
+    "message": "已逐页核对 4 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

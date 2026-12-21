@@ -1,0 +1,3 @@
+# Preserve exported reports and the portable draft checksums across platforms.
+* -text whitespace=cr-at-eol
+README.md text eol=lf

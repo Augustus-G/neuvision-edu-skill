@@ -1,0 +1,116 @@
+{
+  "pages": [
+    {
+      "handwriting": {
+        "model": "NEUVision/InkStudent",
+        "sha256": "c525aef2058d6755894a9fa36a449956f35804e3c1d745d8a261fe51cd789bea",
+        "device": "cuda",
+        "weights": "fp16",
+        "analysis_size_wh": [
+          1500,
+          1000
+        ],
+        "warnings": [
+          "请复核手写与印刷重叠处、公式和图形。"
+        ],
+        "applied": true,
+        "color_cast_compensated": true,
+        "context_size_wh": [
+          1275,
+          850
+        ],
+        "blue_print_protected": false,
+        "mask_fraction": 0.010391,
+        "recovered_ink_pixels": 0,
+        "cleared_fringe_pixels": 38
+      },
+      "mode": "exam_accel",
+      "crop": "none",
+      "corners": null,
+      "warnings": [
+        "请复核手写与印刷重叠处、公式和图形。",
+        "请核对 1 处疑似误擦，位置见 report.json"
+      ],
+      "input_size_wh": [
+        1440,
+        960
+      ],
+      "output_size_wh": [
+        1440,
+        960
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "review": {
+        "quality": {
+          "codes": [],
+          "warnings": [],
+          "sharpness": 0.874,
+          "edge_density": 0.12134,
+          "locations": [],
+          "light": 255,
+          "cut_sides": [],
+          "detail": "normal"
+        },
+        "regions": [
+          {
+            "box": [
+              0.2875,
+              0.5375,
+              0.3458333333333333,
+              0.5525
+            ],
+            "kind": "rule",
+            "reason": "图线或表格线可能中断",
+            "score": 0.92
+          }
+        ],
+        "secondary": [],
+        "integrity": {
+          "status": "review",
+          "counts": {
+            "rule": 1
+          },
+          "analysis_size": [
+            1200,
+            800
+          ]
+        }
+      },
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 16.2671
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [
+    "第 1 页  请复核手写与印刷重叠处、公式和图形。",
+    "第 1 页  请核对 1 处疑似误擦，位置见 report.json"
+  ],
+  "page_workers": 1,
+  "seconds": 16.6949,
+  "verified_pages": 1,
+  "content_check": {
+    "status": "ok",
+    "checked": 1,
+    "total": 1,
+    "issues": [],
+    "seconds": 0.0373,
+    "message": "已逐页核对 1 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [
+      1
+    ],
+    "suspected_erasures": 1,
+    "weak_ocr_lines": 0
+  }
+}

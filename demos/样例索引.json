@@ -1,0 +1,2116 @@
+[
+  {
+    "id": "01",
+    "group": 1,
+    "title": "标准去手写",
+    "source": "01 试卷去手写/worksheet.png",
+    "sources": [
+      "01 试卷去手写/worksheet.png"
+    ],
+    "preview": "01 试卷去手写/worksheet.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "01 试卷去手写/标准去手写（exam）/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "01 试卷去手写/标准去手写（exam）/scan.pdf",
+    "folder": "01 试卷去手写/标准去手写（exam）",
+    "extra": {},
+    "report": "01 试卷去手写/标准去手写（exam）/report.json",
+    "review": "01 试卷去手写/标准去手写（exam）/review.html",
+    "mode": "exam",
+    "features": [
+      "exam",
+      "试卷去手写"
+    ],
+    "engine": "CPU",
+    "note": "自制练习卷用手写体模拟作答。红色批改勾和大部分蓝色答案已去除，右栏仍有细小残笔。请检查“72 ÷ 8”下方的答题线。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"01 试卷去手写/worksheet.png\" --no-crop --mode exam --review --output-dir 复现结果/案例01",
+    "args": [
+      "scan",
+      "01 试卷去手写/worksheet.png",
+      "--no-crop",
+      "--mode",
+      "exam",
+      "--review",
+      "--output-dir",
+      "复现结果/案例01"
+    ],
+    "seconds": 8.8592,
+    "checked": 1,
+    "bytes": 58437,
+    "marks": 1,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "02",
+    "group": 1,
+    "title": "公式保护去手写",
+    "source": "01 试卷去手写/worksheet.png",
+    "sources": [
+      "01 试卷去手写/worksheet.png"
+    ],
+    "preview": "01 试卷去手写/worksheet.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "01 试卷去手写/公式保护（exam_guard）/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "01 试卷去手写/公式保护（exam_guard）/scan.pdf",
+    "folder": "01 试卷去手写/公式保护（exam_guard）",
+    "extra": {},
+    "report": "01 试卷去手写/公式保护（exam_guard）/report.json",
+    "review": "01 试卷去手写/公式保护（exam_guard）/review.html",
+    "mode": "exam_guard",
+    "features": [
+      "exam_guard",
+      "试卷去手写"
+    ],
+    "engine": "CPU",
+    "note": "同一张练习卷使用公式保护模式。右侧的“9”和“84”仍能辨认，左下角“85 − 49”的答题线需要复核。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"01 试卷去手写/worksheet.png\" --no-crop --mode exam_guard --review --output-dir 复现结果/案例02",
+    "args": [
+      "scan",
+      "01 试卷去手写/worksheet.png",
+      "--no-crop",
+      "--mode",
+      "exam_guard",
+      "--review",
+      "--output-dir",
+      "复现结果/案例02"
+    ],
+    "seconds": 3.9627,
+    "checked": 1,
+    "bytes": 63436,
+    "marks": 1,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "03",
+    "group": 2,
+    "title": "三角函数笔记彩色扫描",
+    "source": "02 彩色笔记扫描/notes.png",
+    "sources": [
+      "02 彩色笔记扫描/notes.png"
+    ],
+    "preview": "02 彩色笔记扫描/notes.png",
+    "inputSize": "720 × 960",
+    "images": [
+      "02 彩色笔记扫描/扫描结果/pages/001.png"
+    ],
+    "sizes": [
+      "720 × 960"
+    ],
+    "main": "02 彩色笔记扫描/扫描结果/scan.pdf",
+    "folder": "02 彩色笔记扫描/扫描结果",
+    "extra": {},
+    "report": "02 彩色笔记扫描/扫描结果/report.json",
+    "review": "02 彩色笔记扫描/扫描结果/review.html",
+    "mode": "color",
+    "features": [
+      "color",
+      "彩色笔记扫描"
+    ],
+    "engine": "CPU",
+    "note": "纸面下方的阴影变浅，蓝色三角形和红色辅助线仍可区分。原片右侧没有拍全的公式保持原样。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"02 彩色笔记扫描/notes.png\" --no-crop --mode color --output-dir 复现结果/案例03",
+    "args": [
+      "scan",
+      "02 彩色笔记扫描/notes.png",
+      "--no-crop",
+      "--mode",
+      "color",
+      "--output-dir",
+      "复现结果/案例03"
+    ],
+    "seconds": 0.4095,
+    "checked": 1,
+    "bytes": 257937,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "04",
+    "group": 2,
+    "title": "手动四角拆分双页",
+    "source": "03 双页拆分与校正/open-notebook.png",
+    "sources": [
+      "03 双页拆分与校正/open-notebook.png",
+      "03 双页拆分与校正/pages.json"
+    ],
+    "preview": "03 双页拆分与校正/open-notebook.png",
+    "inputSize": "960 × 1440",
+    "images": [
+      "03 双页拆分与校正/扫描结果/pages/001.png",
+      "03 双页拆分与校正/扫描结果/pages/002.png"
+    ],
+    "sizes": [
+      "328 × 672",
+      "324 × 679"
+    ],
+    "main": "03 双页拆分与校正/扫描结果/scan.pdf",
+    "folder": "03 双页拆分与校正/扫描结果",
+    "extra": {},
+    "report": "03 双页拆分与校正/扫描结果/report.json",
+    "review": "03 双页拆分与校正/扫描结果/review.html",
+    "mode": "color",
+    "features": [
+      "color",
+      "双页拆分与校正"
+    ],
+    "engine": "CPU",
+    "note": "在页面清单中手动标出两页的四角，分别校正透视，按左页、右页的顺序导出。书脊附近仍有弯曲，手指挡住的内容无法还原。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"03 双页拆分与校正/pages.json\" --output-dir 复现结果/案例04",
+    "args": [
+      "scan",
+      "--manifest",
+      "03 双页拆分与校正/pages.json",
+      "--output-dir",
+      "复现结果/案例04"
+    ],
+    "seconds": 0.402,
+    "checked": 2,
+    "bytes": 214192,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "05",
+    "group": 2,
+    "title": "铅笔草图灰度增强",
+    "source": "04 铅笔草图增强/sketch.png",
+    "sources": [
+      "04 铅笔草图增强/sketch.png"
+    ],
+    "preview": "04 铅笔草图增强/sketch.png",
+    "inputSize": "960 × 720",
+    "images": [
+      "04 铅笔草图增强/扫描结果/pages/001.png"
+    ],
+    "sizes": [
+      "960 × 720"
+    ],
+    "main": "04 铅笔草图增强/扫描结果/scan.pdf",
+    "folder": "04 铅笔草图增强/扫描结果",
+    "extra": {},
+    "report": "04 铅笔草图增强/扫描结果/report.json",
+    "review": "04 铅笔草图增强/扫描结果/review.html",
+    "mode": "gray",
+    "features": [
+      "gray",
+      "铅笔草图增强"
+    ],
+    "engine": "CPU",
+    "note": "灰度扫描减轻了纸面偏色。对照左下角的斜线和分数标注，检查浅铅笔线与方格的保留情况。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"04 铅笔草图增强/sketch.png\" --no-crop --mode gray --output-dir 复现结果/案例05",
+    "args": [
+      "scan",
+      "04 铅笔草图增强/sketch.png",
+      "--no-crop",
+      "--mode",
+      "gray",
+      "--output-dir",
+      "复现结果/案例05"
+    ],
+    "seconds": 0.4001,
+    "checked": 1,
+    "bytes": 221196,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "06",
+    "group": 1,
+    "title": "CPU 快扫与双份讲评卷",
+    "source": "05 试卷、错题与作业/inputs/math.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/math.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/math.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷/scan.pdf",
+    "folder": "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷",
+    "extra": {
+      "讲评卷": "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷/teaching.pdf"
+    },
+    "report": "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷/report.json",
+    "review": "05 试卷、错题与作业/01 CPU 快扫与双份讲评卷/review.html",
+    "mode": "exam_lite",
+    "features": [
+      "exam_lite",
+      "--companion",
+      "--review"
+    ],
+    "engine": "CPU",
+    "note": "蓝色答案和红勾均为模拟笔迹。打开 teaching.pdf 可查看带答案的彩色讲评卷。重练卷清除了红勾，但右边两题仍有残笔。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/math.png\" --mode exam_lite --companion --no-crop --review --output-dir 复现结果/案例06",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/math.png",
+      "--mode",
+      "exam_lite",
+      "--companion",
+      "--no-crop",
+      "--review",
+      "--output-dir",
+      "复现结果/案例06"
+    ],
+    "seconds": 4.8988,
+    "checked": 2,
+    "bytes": 62428,
+    "marks": 1,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "07",
+    "group": 1,
+    "title": "显卡快扫",
+    "source": "05 试卷、错题与作业/inputs/math.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/math.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/math.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/02 显卡快扫/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/02 显卡快扫/scan.pdf",
+    "folder": "05 试卷、错题与作业/02 显卡快扫",
+    "extra": {},
+    "report": "05 试卷、错题与作业/02 显卡快扫/report.json",
+    "review": "05 试卷、错题与作业/02 显卡快扫/review.html",
+    "mode": "exam_accel",
+    "features": [
+      "exam_accel",
+      "CUDA",
+      "蒸馏模型"
+    ],
+    "engine": "CUDA",
+    "note": "使用试卷输入与蒸馏权重，报告中 device 为 cuda。本次使用 RTX 4060 Laptop GPU，设备不同可能回退到 CPU。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/math.png\" --mode exam_accel --no-crop --review --output-dir 复现结果/案例07",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/math.png",
+      "--mode",
+      "exam_accel",
+      "--no-crop",
+      "--review",
+      "--output-dir",
+      "复现结果/案例07"
+    ],
+    "seconds": 16.6949,
+    "checked": 1,
+    "bytes": 62672,
+    "marks": 1,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "08",
+    "group": 1,
+    "title": "高清精修与显卡复查",
+    "source": "05 试卷、错题与作业/inputs/math.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/math.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/math.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/03 高清精修与显卡复查/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/03 高清精修与显卡复查/scan.pdf",
+    "folder": "05 试卷、错题与作业/03 高清精修与显卡复查",
+    "extra": {},
+    "report": "05 试卷、错题与作业/03 高清精修与显卡复查/report.json",
+    "review": "05 试卷、错题与作业/03 高清精修与显卡复查/review.html",
+    "mode": "exam_detail",
+    "features": [
+      "exam_detail",
+      "CUDA 复查",
+      "--review"
+    ],
+    "engine": "CPU + CUDA",
+    "note": "先由 CPU 处理，再用显卡进行双尺度复查。此页 detail_pass 为 cuda。对比试卷右侧的“9”和“84”，仍需检查是否有残笔。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/math.png\" --mode exam_detail --no-crop --review --output-dir 复现结果/案例08",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/math.png",
+      "--mode",
+      "exam_detail",
+      "--no-crop",
+      "--review",
+      "--output-dir",
+      "复现结果/案例08"
+    ],
+    "seconds": 15.3421,
+    "checked": 1,
+    "bytes": 63436,
+    "marks": 1,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "09",
+    "group": 1,
+    "title": "对照空白 PDF 恢复印刷线",
+    "source": "05 试卷、错题与作业/inputs/math.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/math.png",
+      "05 试卷、错题与作业/inputs/blank.pdf"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/math.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线/scan.pdf",
+    "folder": "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线",
+    "extra": {
+      "讲评卷": "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线/teaching.pdf"
+    },
+    "report": "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线/report.json",
+    "review": "05 试卷、错题与作业/04 对照空白 PDF 恢复印刷线/review.html",
+    "mode": "exam_guard",
+    "features": [
+      "--blank",
+      "--blank-page",
+      "--companion",
+      "空白卷核对"
+    ],
+    "engine": "CPU",
+    "note": "以同版空白 PDF 第 1 页作参考，在“85 − 49”答题线处恢复了 25 个像素。请对照原题和讲评卷检查，原卷无法补出原图没有拍到的内容。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/math.png\" --mode exam_guard --no-crop --blank \"05 试卷、错题与作业/inputs/blank.pdf\" --blank-page 1 --review --companion --output-dir 复现结果/案例09",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/math.png",
+      "--mode",
+      "exam_guard",
+      "--no-crop",
+      "--blank",
+      "05 试卷、错题与作业/inputs/blank.pdf",
+      "--blank-page",
+      "1",
+      "--review",
+      "--companion",
+      "--output-dir",
+      "复现结果/案例09"
+    ],
+    "seconds": 1.3001,
+    "checked": 2,
+    "bytes": 63440,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "10",
+    "group": 1,
+    "title": "手动还原指定区域",
+    "source": "05 试卷、错题与作业/inputs/math.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/math.png",
+      "05 试卷、错题与作业/inputs/restore.json"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/math.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/05 手动还原指定区域/pages/001.png"
+    ],
+    "sizes": [
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/05 手动还原指定区域/scan.pdf",
+    "folder": "05 试卷、错题与作业/05 手动还原指定区域",
+    "extra": {},
+    "report": "05 试卷、错题与作业/05 手动还原指定区域/report.json",
+    "review": "05 试卷、错题与作业/05 手动还原指定区域/review.html",
+    "mode": "exam_lite",
+    "features": [
+      "restores",
+      "局部还原",
+      "--manifest"
+    ],
+    "engine": "CPU",
+    "note": "清单框选第一道题的答题区，去手写后将“63”连同原来的笔迹一并还原。与 CPU 快扫结果对照即可看到差别。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"05 试卷、错题与作业/inputs/restore.json\" --output-dir 复现结果/案例10",
+    "args": [
+      "scan",
+      "--manifest",
+      "05 试卷、错题与作业/inputs/restore.json",
+      "--output-dir",
+      "复现结果/案例10"
+    ],
+    "seconds": 1.0161,
+    "checked": 1,
+    "bytes": 66665,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "11",
+    "group": 1,
+    "title": "逐页指定两类参考图",
+    "source": "05 试卷、错题与作业/inputs/glare.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/glare.png",
+      "05 试卷、错题与作业/inputs/math.png",
+      "05 试卷、错题与作业/inputs/donor.png",
+      "05 试卷、错题与作业/inputs/blank.png",
+      "05 试卷、错题与作业/inputs/references.json"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/glare.png",
+    "inputSize": "870 × 1240",
+    "images": [
+      "05 试卷、错题与作业/06 逐页指定两类参考图/pages/001.png",
+      "05 试卷、错题与作业/06 逐页指定两类参考图/pages/002.png"
+    ],
+    "sizes": [
+      "870 × 1240",
+      "1440 × 960"
+    ],
+    "main": "05 试卷、错题与作业/06 逐页指定两类参考图/scan.pdf",
+    "folder": "05 试卷、错题与作业/06 逐页指定两类参考图",
+    "extra": {},
+    "report": "05 试卷、错题与作业/06 逐页指定两类参考图/report.json",
+    "review": "05 试卷、错题与作业/06 逐页指定两类参考图/review.html",
+    "mode": "color + exam_guard",
+    "features": [
+      "glare_photos",
+      "blank",
+      "多页清单",
+      "同版空白图片"
+    ],
+    "engine": "CPU",
+    "note": "使用同一份清单处理两页。第 1 页根据另一角度的讲义补拍减轻反光，第 2 页根据同版空白 PNG 核对印刷笔画。两页均触发了修复。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"05 试卷、错题与作业/inputs/references.json\" --review --output-dir 复现结果/案例11",
+    "args": [
+      "scan",
+      "--manifest",
+      "05 试卷、错题与作业/inputs/references.json",
+      "--review",
+      "--output-dir",
+      "复现结果/案例11"
+    ],
+    "seconds": 1.4508,
+    "checked": 2,
+    "bytes": 369094,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "12",
+    "group": 3,
+    "title": "自动切题生成 A4 练习册",
+    "source": "05 试卷、错题与作业/inputs/optics.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/optics.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/optics.png",
+    "inputSize": "1200 × 1460",
+    "images": [
+      "05 试卷、错题与作业/07 自动切题生成 A4 练习册/pages/001.png",
+      "05 试卷、错题与作业/07 自动切题生成 A4 练习册/pages/002.png"
+    ],
+    "sizes": [
+      "1012 × 1432",
+      "1012 × 1432"
+    ],
+    "main": "05 试卷、错题与作业/07 自动切题生成 A4 练习册/workbook.pdf",
+    "folder": "05 试卷、错题与作业/07 自动切题生成 A4 练习册",
+    "extra": {},
+    "report": "05 试卷、错题与作业/07 自动切题生成 A4 练习册/report.json",
+    "review": "05 试卷、错题与作业/07 自动切题生成 A4 练习册/review.html",
+    "mode": "workbook",
+    "features": [
+      "--workbook",
+      "自动切题",
+      "--answer-lines"
+    ],
+    "engine": "CPU",
+    "note": "自制计算摄像学练习页自动切出 4 道题，排成 2 页，每题留 2 行。自动切题不判断题目对错。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/optics.png\" --mode original --no-crop --workbook --answer-lines 2 --output-dir 复现结果/案例12",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/optics.png",
+      "--mode",
+      "original",
+      "--no-crop",
+      "--workbook",
+      "--answer-lines",
+      "2",
+      "--output-dir",
+      "复现结果/案例12"
+    ],
+    "seconds": 0.4837,
+    "checked": 2,
+    "bytes": 364074,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "13",
+    "group": 3,
+    "title": "手选错题与逐题留行",
+    "source": "05 试卷、错题与作业/inputs/optics.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/optics.png",
+      "05 试卷、错题与作业/inputs/choose.json"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/optics.png",
+    "inputSize": "1200 × 1460",
+    "images": [
+      "05 试卷、错题与作业/08 手选错题与逐题留行/pages/001.png"
+    ],
+    "sizes": [
+      "1012 × 1432"
+    ],
+    "main": "05 试卷、错题与作业/08 手选错题与逐题留行/workbook.pdf",
+    "folder": "05 试卷、错题与作业/08 手选错题与逐题留行",
+    "extra": {},
+    "report": "05 试卷、错题与作业/08 手选错题与逐题留行/report.json",
+    "review": "05 试卷、错题与作业/08 手选错题与逐题留行/review.html",
+    "mode": "workbook",
+    "features": [
+      "--workbook",
+      "question_boxes",
+      "question_lines",
+      "逐题留白"
+    ],
+    "engine": "CPU",
+    "note": "清单中仅选择第 2 题与第 4 题，分别留 3 行和 6 行。逐题行数优先于全卷默认的 4 行。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"05 试卷、错题与作业/inputs/choose.json\" --workbook --answer-lines 4 --output-dir 复现结果/案例13",
+    "args": [
+      "scan",
+      "--manifest",
+      "05 试卷、错题与作业/inputs/choose.json",
+      "--workbook",
+      "--answer-lines",
+      "4",
+      "--output-dir",
+      "复现结果/案例13"
+    ],
+    "seconds": 0.3794,
+    "checked": 1,
+    "bytes": 180530,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "14",
+    "group": 3,
+    "title": "缺页、重复页与空白页检查",
+    "source": "05 试卷、错题与作业/inputs/page01.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/page01.png",
+      "05 试卷、错题与作业/inputs/page03.png",
+      "05 试卷、错题与作业/inputs/page04.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/page01.png",
+    "inputSize": "1440 × 960",
+    "images": [
+      "05 试卷、错题与作业/09 缺页、重复页与空白页检查/pages/001.png",
+      "05 试卷、错题与作业/09 缺页、重复页与空白页检查/pages/002.png",
+      "05 试卷、错题与作业/09 缺页、重复页与空白页检查/pages/003.png",
+      "05 试卷、错题与作业/09 缺页、重复页与空白页检查/pages/004.png"
+    ],
+    "sizes": [
+      "1440 × 960",
+      "1200 × 800",
+      "1200 × 800",
+      "1200 × 800"
+    ],
+    "main": "05 试卷、错题与作业/09 缺页、重复页与空白页检查/scan.pdf",
+    "folder": "05 试卷、错题与作业/09 缺页、重复页与空白页检查",
+    "extra": {},
+    "report": "05 试卷、错题与作业/09 缺页、重复页与空白页检查/report.json",
+    "review": "05 试卷、错题与作业/09 缺页、重复页与空白页检查/review.html",
+    "mode": "color",
+    "features": [
+      "--check-pages",
+      "--expected-pages",
+      "重复页",
+      "空白页",
+      "文件名跳号"
+    ],
+    "engine": "CPU",
+    "note": "故意少交一页并重复第 2 张。预期 5 页，实际 4 页。第 2、3 页重复，第 4 页近乎空白，文件序号缺少 02。核对清单保留全部提示。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/page01.png\" \"05 试卷、错题与作业/inputs/page03.png\" \"05 试卷、错题与作业/inputs/page03.png\" \"05 试卷、错题与作业/inputs/page04.png\" --mode color --no-crop --expected-pages 5 --check-pages --review --output-dir 复现结果/案例14",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/page01.png",
+      "05 试卷、错题与作业/inputs/page03.png",
+      "05 试卷、错题与作业/inputs/page03.png",
+      "05 试卷、错题与作业/inputs/page04.png",
+      "--mode",
+      "color",
+      "--no-crop",
+      "--expected-pages",
+      "5",
+      "--check-pages",
+      "--review",
+      "--output-dir",
+      "复现结果/案例14"
+    ],
+    "seconds": 0.5135,
+    "checked": 4,
+    "bytes": 205208,
+    "marks": 0,
+    "issues": [
+      "预计 5 页，当前 4 页，请核对总数。",
+      "第 2、3 页来自同一原页，请核对。",
+      "第 4 页接近空白，请核对。",
+      "第 1、2 页之间的文件序号缺少 2，请核对选页。"
+    ],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "15",
+    "group": 3,
+    "title": "保留原色并压缩提交副本",
+    "source": "05 试卷、错题与作业/inputs/notes.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/notes.png",
+      "05 试卷、错题与作业/inputs/sketch.png"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/notes.png",
+    "inputSize": "720 × 960",
+    "images": [
+      "05 试卷、错题与作业/10 保留原色并压缩提交副本/pages/001.png",
+      "05 试卷、错题与作业/10 保留原色并压缩提交副本/pages/002.png"
+    ],
+    "sizes": [
+      "720 × 960",
+      "960 × 720"
+    ],
+    "main": "05 试卷、错题与作业/10 保留原色并压缩提交副本/scan.pdf",
+    "folder": "05 试卷、错题与作业/10 保留原色并压缩提交副本",
+    "extra": {
+      "限大小提交版": "05 试卷、错题与作业/10 保留原色并压缩提交副本/submission.pdf"
+    },
+    "report": "05 试卷、错题与作业/10 保留原色并压缩提交副本/report.json",
+    "review": "05 试卷、错题与作业/10 保留原色并压缩提交副本/review.html",
+    "mode": "original",
+    "features": [
+      "--submission-mb",
+      "提交副本",
+      "原色保留笔迹"
+    ],
+    "engine": "CPU",
+    "note": "主卷为 330,326 字节。上限设为 0.25 MB，另存的 submission.pdf 为 232,504 字节，已回读 2 页。对比小字、铅笔线与原色笔记。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"05 试卷、错题与作业/inputs/notes.png\" \"05 试卷、错题与作业/inputs/sketch.png\" --mode original --no-crop --expected-pages 2 --submission-mb 0.25 --output-dir 复现结果/案例15",
+    "args": [
+      "scan",
+      "05 试卷、错题与作业/inputs/notes.png",
+      "05 试卷、错题与作业/inputs/sketch.png",
+      "--mode",
+      "original",
+      "--no-crop",
+      "--expected-pages",
+      "2",
+      "--submission-mb",
+      "0.25",
+      "--output-dir",
+      "复现结果/案例15"
+    ],
+    "seconds": 0.5304,
+    "checked": 4,
+    "bytes": 330326,
+    "marks": 0,
+    "issues": [
+      "第 1 页  ·  左边有笔画，请检查是否截字",
+      "第 1 页  ·  右边有笔画，请检查是否截字",
+      "第 2 页  ·  上边有笔画，请检查是否截字",
+      "第 2 页  ·  左边有笔画，请检查是否截字"
+    ],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "16",
+    "group": 3,
+    "title": "从可移动草稿恢复扫描",
+    "source": "05 试卷、错题与作业/inputs/draft/sources/00001.png",
+    "sources": [
+      "05 试卷、错题与作业/inputs/draft/sources/00001.png",
+      "05 试卷、错题与作业/inputs/draft/sources/00002.png",
+      "05 试卷、错题与作业/inputs/draft/教学扫描.neuscan",
+      "05 试卷、错题与作业/inputs/draft/原件校验.json"
+    ],
+    "preview": "05 试卷、错题与作业/inputs/draft/sources/00001.png",
+    "inputSize": "1200 × 1460",
+    "images": [
+      "05 试卷、错题与作业/11 从可移动草稿恢复扫描/pages/001.png",
+      "05 试卷、错题与作业/11 从可移动草稿恢复扫描/pages/002.png"
+    ],
+    "sizes": [
+      "986 × 1200",
+      "1200 × 800"
+    ],
+    "main": "05 试卷、错题与作业/11 从可移动草稿恢复扫描/scan.pdf",
+    "folder": "05 试卷、错题与作业/11 从可移动草稿恢复扫描",
+    "extra": {},
+    "report": "05 试卷、错题与作业/11 从可移动草稿恢复扫描/report.json",
+    "review": "05 试卷、错题与作业/11 从可移动草稿恢复扫描/review.html",
+    "mode": "original",
+    "features": [
+      "--manifest",
+      ".neuscan",
+      "原件校验",
+      "--max-edge"
+    ],
+    "engine": "CPU",
+    "note": "读取教学扫描草稿并复核原件校验值，恢复两页资料。导出时覆盖原长边设置，最长边改为 1200 像素。请保留整个 draft 目录。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"05 试卷、错题与作业/inputs/draft/教学扫描.neuscan\" --max-edge 1200 --check-pages --output-dir 复现结果/案例16",
+    "args": [
+      "scan",
+      "--manifest",
+      "05 试卷、错题与作业/inputs/draft/教学扫描.neuscan",
+      "--max-edge",
+      "1200",
+      "--check-pages",
+      "--output-dir",
+      "复现结果/案例16"
+    ],
+    "seconds": 1.1913,
+    "checked": 2,
+    "bytes": 205972,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "17",
+    "group": 2,
+    "title": "自动裁边与透视校正",
+    "source": "06 扫描校正与书页/perspective.png",
+    "sources": [
+      "06 扫描校正与书页/perspective.png"
+    ],
+    "preview": "06 扫描校正与书页/perspective.png",
+    "inputSize": "1400 × 1060",
+    "images": [
+      "06 扫描校正与书页/01 自动裁边与透视校正/pages/001.png"
+    ],
+    "sizes": [
+      "1234 × 920"
+    ],
+    "main": "06 扫描校正与书页/01 自动裁边与透视校正/scan.pdf",
+    "folder": "06 扫描校正与书页/01 自动裁边与透视校正",
+    "extra": {},
+    "report": "06 扫描校正与书页/01 自动裁边与透视校正/report.json",
+    "review": "06 扫描校正与书页/01 自动裁边与透视校正/review.html",
+    "mode": "color",
+    "features": [
+      "--mode color",
+      "自动裁边",
+      "透视校正",
+      "阴影校正"
+    ],
+    "engine": "CPU",
+    "note": "合成的斜拍光学讲义。未指定四角，程序自动定位纸边，去除桌面并拉正图文。对照四个角、焦点和页底说明。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/perspective.png\" --mode color --output-dir 复现结果/案例17",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/perspective.png",
+      "--mode",
+      "color",
+      "--output-dir",
+      "复现结果/案例17"
+    ],
+    "seconds": 0.4294,
+    "checked": 1,
+    "bytes": 190964,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "18",
+    "group": 2,
+    "title": "黑白打印",
+    "source": "06 扫描校正与书页/shadow.png",
+    "sources": [
+      "06 扫描校正与书页/shadow.png"
+    ],
+    "preview": "06 扫描校正与书页/shadow.png",
+    "inputSize": "1060 × 800",
+    "images": [
+      "06 扫描校正与书页/02 黑白打印/pages/001.png"
+    ],
+    "sizes": [
+      "1060 × 800"
+    ],
+    "main": "06 扫描校正与书页/02 黑白打印/scan.pdf",
+    "folder": "06 扫描校正与书页/02 黑白打印",
+    "extra": {},
+    "report": "06 扫描校正与书页/02 黑白打印/report.json",
+    "review": "06 扫描校正与书页/02 黑白打印/review.html",
+    "mode": "bw",
+    "features": [
+      "--mode bw",
+      "--no-crop",
+      "黑白二值化"
+    ],
+    "engine": "CPU",
+    "note": "自制讲义左侧模拟斜向阴影。黑白模式将输出压成两种像素值，便于打印，但不保留红绿光线的颜色区别。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/shadow.png\" --mode bw --no-crop --output-dir 复现结果/案例18",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/shadow.png",
+      "--mode",
+      "bw",
+      "--no-crop",
+      "--output-dir",
+      "复现结果/案例18"
+    ],
+    "seconds": 0.3734,
+    "checked": 1,
+    "bytes": 9523,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "19",
+    "group": 2,
+    "title": "旋转与缩小",
+    "source": "06 扫描校正与书页/sideways.png",
+    "sources": [
+      "06 扫描校正与书页/sideways.png"
+    ],
+    "preview": "06 扫描校正与书页/sideways.png",
+    "inputSize": "800 × 1060",
+    "images": [
+      "06 扫描校正与书页/03 旋转与缩小/pages/001.png"
+    ],
+    "sizes": [
+      "720 × 543"
+    ],
+    "main": "06 扫描校正与书页/03 旋转与缩小/scan.pdf",
+    "folder": "06 扫描校正与书页/03 旋转与缩小",
+    "extra": {},
+    "report": "06 扫描校正与书页/03 旋转与缩小/report.json",
+    "review": "06 扫描校正与书页/03 旋转与缩小/review.html",
+    "mode": "original",
+    "features": [
+      "--mode original",
+      "--rotate 90",
+      "--max-edge 720",
+      "--no-crop"
+    ],
+    "engine": "CPU",
+    "note": "这张自制讲义横放时方向不正，顺时针旋转 90 度后按比例缩小到 720 × 543 像素。原色模式保留纸色与彩色光线。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/sideways.png\" --mode original --no-crop --rotate 90 --max-edge 720 --output-dir 复现结果/案例19",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/sideways.png",
+      "--mode",
+      "original",
+      "--no-crop",
+      "--rotate",
+      "90",
+      "--max-edge",
+      "720",
+      "--output-dir",
+      "复现结果/案例19"
+    ],
+    "seconds": 0.3695,
+    "checked": 1,
+    "bytes": 57094,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "20",
+    "group": 2,
+    "title": "黑板照片反色",
+    "source": "06 扫描校正与书页/board.png",
+    "sources": [
+      "06 扫描校正与书页/board.png"
+    ],
+    "preview": "06 扫描校正与书页/board.png",
+    "inputSize": "1280 × 770",
+    "images": [
+      "06 扫描校正与书页/04 黑板照片反色/pages/001.png"
+    ],
+    "sizes": [
+      "1280 × 770"
+    ],
+    "main": "06 扫描校正与书页/04 黑板照片反色/scan.pdf",
+    "folder": "06 扫描校正与书页/04 黑板照片反色",
+    "extra": {},
+    "report": "06 扫描校正与书页/04 黑板照片反色/report.json",
+    "review": "06 扫描校正与书页/04 黑板照片反色/review.html",
+    "mode": "board",
+    "features": [
+      "--mode board",
+      "--no-crop",
+      "深色板书反色"
+    ],
+    "engine": "CPU",
+    "note": "自制深绿色板书样张。程序检测到深色背景后自动反色，输出浅底深字。检查函数顶点、负号和对称轴虚线。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/board.png\" --mode board --no-crop --output-dir 复现结果/案例20",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/board.png",
+      "--mode",
+      "board",
+      "--no-crop",
+      "--output-dir",
+      "复现结果/案例20"
+    ],
+    "seconds": 0.4086,
+    "checked": 1,
+    "bytes": 35027,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "21",
+    "group": 2,
+    "title": "清理页边指尖",
+    "source": "06 扫描校正与书页/margin.png",
+    "sources": [
+      "06 扫描校正与书页/margin.png"
+    ],
+    "preview": "06 扫描校正与书页/margin.png",
+    "inputSize": "900 × 1080",
+    "images": [
+      "06 扫描校正与书页/05 清理页边指尖/pages/001.png"
+    ],
+    "sizes": [
+      "900 × 1080"
+    ],
+    "main": "06 扫描校正与书页/05 清理页边指尖/scan.pdf",
+    "folder": "06 扫描校正与书页/05 清理页边指尖",
+    "extra": {},
+    "report": "06 扫描校正与书页/05 清理页边指尖/report.json",
+    "review": "06 扫描校正与书页/05 清理页边指尖/review.html",
+    "mode": "color",
+    "features": [
+      "--mode color",
+      "--fingers",
+      "--no-crop"
+    ],
+    "engine": "CPU",
+    "note": "自制分数练习，左边缘为模拟指尖。模型确认并清理了 1 处空白页边。核对第 2 题的序号、分数线和减号。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/margin.png\" --mode color --no-crop --fingers --output-dir 复现结果/案例21",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/margin.png",
+      "--mode",
+      "color",
+      "--no-crop",
+      "--fingers",
+      "--output-dir",
+      "复现结果/案例21"
+    ],
+    "seconds": 0.447,
+    "checked": 1,
+    "bytes": 55117,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "22",
+    "group": 2,
+    "title": "保留页边原貌",
+    "source": "06 扫描校正与书页/margin.png",
+    "sources": [
+      "06 扫描校正与书页/margin.png"
+    ],
+    "preview": "06 扫描校正与书页/margin.png",
+    "inputSize": "900 × 1080",
+    "images": [
+      "06 扫描校正与书页/06 保留页边原貌/pages/001.png"
+    ],
+    "sizes": [
+      "900 × 1080"
+    ],
+    "main": "06 扫描校正与书页/06 保留页边原貌/scan.pdf",
+    "folder": "06 扫描校正与书页/06 保留页边原貌",
+    "extra": {},
+    "report": "06 扫描校正与书页/06 保留页边原貌/report.json",
+    "review": "06 扫描校正与书页/06 保留页边原貌/review.html",
+    "mode": "color",
+    "features": [
+      "--mode color",
+      "--no-fingers",
+      "--no-crop"
+    ],
+    "engine": "CPU",
+    "note": "与指尖清理使用同一张自制练习页。关闭页边清理后，左侧模拟指尖仍保留。适合对照边缘修补前后的差别。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/margin.png\" --mode color --no-crop --no-fingers --output-dir 复现结果/案例22",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/margin.png",
+      "--mode",
+      "color",
+      "--no-crop",
+      "--no-fingers",
+      "--output-dir",
+      "复现结果/案例22"
+    ],
+    "seconds": 0.3907,
+    "checked": 1,
+    "bytes": 62246,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "23",
+    "group": 2,
+    "title": "弯曲书页展平",
+    "source": "06 扫描校正与书页/curved.png",
+    "sources": [
+      "06 扫描校正与书页/curved.png"
+    ],
+    "preview": "06 扫描校正与书页/curved.png",
+    "inputSize": "870 × 1240",
+    "images": [
+      "06 扫描校正与书页/07 弯曲书页展平/pages/001.png"
+    ],
+    "sizes": [
+      "870 × 1240"
+    ],
+    "main": "06 扫描校正与书页/07 弯曲书页展平/scan.pdf",
+    "folder": "06 扫描校正与书页/07 弯曲书页展平",
+    "extra": {},
+    "report": "06 扫描校正与书页/07 弯曲书页展平/report.json",
+    "review": "06 扫描校正与书页/07 弯曲书页展平/review.html",
+    "mode": "book",
+    "features": [
+      "--mode book",
+      "--no-crop",
+      "单页展平"
+    ],
+    "engine": "CPU",
+    "note": "这张自制书页模拟纸面弯曲。程序利用 18 行文字校正页面。可沿正文行和页底红线对照弯曲变化，页边仍有轻微起伏。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/curved.png\" --mode book --no-crop --output-dir 复现结果/案例23",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/curved.png",
+      "--mode",
+      "book",
+      "--no-crop",
+      "--output-dir",
+      "复现结果/案例23"
+    ],
+    "seconds": 0.6325,
+    "checked": 1,
+    "bytes": 310124,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "24",
+    "group": 2,
+    "title": "书脊检测与双页展平",
+    "source": "06 扫描校正与书页/spread.png",
+    "sources": [
+      "06 扫描校正与书页/spread.png"
+    ],
+    "preview": "06 扫描校正与书页/spread.png",
+    "inputSize": "1740 × 1240",
+    "images": [
+      "06 扫描校正与书页/08 书脊检测与双页展平/pages/001.png"
+    ],
+    "sizes": [
+      "1740 × 1240"
+    ],
+    "main": "06 扫描校正与书页/08 书脊检测与双页展平/scan.pdf",
+    "folder": "06 扫描校正与书页/08 书脊检测与双页展平",
+    "extra": {},
+    "report": "06 扫描校正与书页/08 书脊检测与双页展平/report.json",
+    "review": "06 扫描校正与书页/08 书脊检测与双页展平/review.html",
+    "mode": "book",
+    "features": [
+      "--mode book",
+      "--no-crop",
+      "书脊检测",
+      "双页展平"
+    ],
+    "engine": "CPU",
+    "note": "自制双页样张含中央书脊阴影。自动识别书脊后，左右分别使用 18 行和 17 行文字校正，两侧仍合在一张成品图中。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/spread.png\" --mode book --no-crop --output-dir 复现结果/案例24",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/spread.png",
+      "--mode",
+      "book",
+      "--no-crop",
+      "--output-dir",
+      "复现结果/案例24"
+    ],
+    "seconds": 0.7119,
+    "checked": 1,
+    "bytes": 647702,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "25",
+    "group": 2,
+    "title": "拍摄质量与反光定位",
+    "source": "06 扫描校正与书页/glare.png",
+    "sources": [
+      "06 扫描校正与书页/glare.png"
+    ],
+    "preview": "06 扫描校正与书页/glare.png",
+    "inputSize": "870 × 1240",
+    "images": [
+      "06 扫描校正与书页/09 拍摄质量与反光定位/pages/001.png"
+    ],
+    "sizes": [
+      "870 × 1240"
+    ],
+    "main": "06 扫描校正与书页/09 拍摄质量与反光定位/scan.pdf",
+    "folder": "06 扫描校正与书页/09 拍摄质量与反光定位",
+    "extra": {},
+    "report": "06 扫描校正与书页/09 拍摄质量与反光定位/report.json",
+    "review": "06 扫描校正与书页/09 拍摄质量与反光定位/review.html",
+    "mode": "color",
+    "features": [
+      "--check-pages",
+      "--review",
+      "--mode color",
+      "--no-crop",
+      "反光定位",
+      "glare"
+    ],
+    "engine": "CPU",
+    "note": "自制讲义中央模拟过曝，未使用补拍。查页和逐页复核均提示第 1 页局部过亮，报告中的 glare 位置约为横向 37% 至 71%、纵向 37% 至 59%。对照下一组补拍结果可查看修复情况。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/glare.png\" --mode color --no-crop --review --check-pages --output-dir 复现结果/案例25",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/glare.png",
+      "--mode",
+      "color",
+      "--no-crop",
+      "--review",
+      "--check-pages",
+      "--output-dir",
+      "复现结果/案例25"
+    ],
+    "seconds": 0.4344,
+    "checked": 1,
+    "bytes": 284016,
+    "marks": 0,
+    "issues": [
+      "第 1 页  ·  局部过亮，请换角度避反光"
+    ],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "26",
+    "group": 2,
+    "title": "同页补拍减轻反光",
+    "source": "06 扫描校正与书页/glare.png",
+    "sources": [
+      "06 扫描校正与书页/glare.png",
+      "06 扫描校正与书页/donor.png"
+    ],
+    "preview": "06 扫描校正与书页/glare.png",
+    "inputSize": "870 × 1240",
+    "images": [
+      "06 扫描校正与书页/10 同页补拍减轻反光/pages/001.png"
+    ],
+    "sizes": [
+      "870 × 1240"
+    ],
+    "main": "06 扫描校正与书页/10 同页补拍减轻反光/scan.pdf",
+    "folder": "06 扫描校正与书页/10 同页补拍减轻反光",
+    "extra": {},
+    "report": "06 扫描校正与书页/10 同页补拍减轻反光/report.json",
+    "review": "06 扫描校正与书页/10 同页补拍减轻反光/review.html",
+    "mode": "color",
+    "features": [
+      "--mode color",
+      "--glare-photo",
+      "--no-crop",
+      "同页补拍配准"
+    ],
+    "engine": "CPU",
+    "note": "两张自制讲义模拟不同拍摄角度。程序对齐同页补拍，在 1 处亮斑内补回“物距与像距”段落的文字。亮斑边缘有轻微色差，请对照补拍检查。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"06 扫描校正与书页/glare.png\" --mode color --no-crop --glare-photo \"06 扫描校正与书页/donor.png\" --output-dir 复现结果/案例26",
+    "args": [
+      "scan",
+      "06 扫描校正与书页/glare.png",
+      "--mode",
+      "color",
+      "--no-crop",
+      "--glare-photo",
+      "06 扫描校正与书页/donor.png",
+      "--output-dir",
+      "复现结果/案例26"
+    ],
+    "seconds": 0.6575,
+    "checked": 1,
+    "bytes": 305894,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "27",
+    "group": 4,
+    "title": "PDF 选页与重排",
+    "source": "07 PDF 与文字识别/inputs/lesson.pdf",
+    "sources": [
+      "07 PDF 与文字识别/inputs/lesson.pdf"
+    ],
+    "preview": "07 PDF 与文字识别/inputs/lesson.png",
+    "inputSize": "PDF · 4 页",
+    "images": [
+      "07 PDF 与文字识别/01 PDF 选页与重排/pages/001.png",
+      "07 PDF 与文字识别/01 PDF 选页与重排/pages/002.png",
+      "07 PDF 与文字识别/01 PDF 选页与重排/pages/003.png"
+    ],
+    "sizes": [
+      "1200 × 840",
+      "1200 × 840",
+      "1200 × 840"
+    ],
+    "main": "07 PDF 与文字识别/01 PDF 选页与重排/scan.pdf",
+    "folder": "07 PDF 与文字识别/01 PDF 选页与重排",
+    "extra": {
+      "提取文字": "07 PDF 与文字识别/01 PDF 选页与重排/text.txt"
+    },
+    "report": "07 PDF 与文字识别/01 PDF 选页与重排/report.json",
+    "review": "07 PDF 与文字识别/01 PDF 选页与重排/review.html",
+    "mode": "original",
+    "features": [
+      "--pdf-pages",
+      "--ocr",
+      "PDF 原页保留",
+      "原生文字提取"
+    ],
+    "engine": "CPU",
+    "note": "原讲义共 4 页，按第 3、1、2 页导出，略去第 4 页。成品仍能选中文字，搜索“斜拍与透视”可定位到新的首页。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"07 PDF 与文字识别/inputs/lesson.pdf\" --pdf-pages \"3,1-2\" --ocr --max-edge 1200 --output-dir 复现结果/案例27",
+    "args": [
+      "scan",
+      "07 PDF 与文字识别/inputs/lesson.pdf",
+      "--pdf-pages",
+      "3,1-2",
+      "--ocr",
+      "--max-edge",
+      "1200",
+      "--output-dir",
+      "复现结果/案例27"
+    ],
+    "seconds": 0.1406,
+    "checked": 3,
+    "bytes": 45372,
+    "marks": 0,
+    "issues": [],
+    "lines": 24,
+    "times": []
+  },
+  {
+    "id": "28",
+    "group": 4,
+    "title": "中文图片转可搜索 PDF",
+    "source": "07 PDF 与文字识别/inputs/observation.png",
+    "sources": [
+      "07 PDF 与文字识别/inputs/observation.png"
+    ],
+    "preview": "07 PDF 与文字识别/inputs/observation.png",
+    "inputSize": "1200 × 840",
+    "images": [
+      "07 PDF 与文字识别/02 中文图片转可搜索 PDF/pages/001.png"
+    ],
+    "sizes": [
+      "1200 × 840"
+    ],
+    "main": "07 PDF 与文字识别/02 中文图片转可搜索 PDF/scan.pdf",
+    "folder": "07 PDF 与文字识别/02 中文图片转可搜索 PDF",
+    "extra": {
+      "提取文字": "07 PDF 与文字识别/02 中文图片转可搜索 PDF/text.txt"
+    },
+    "report": "07 PDF 与文字识别/02 中文图片转可搜索 PDF/report.json",
+    "review": "07 PDF 与文字识别/02 中文图片转可搜索 PDF/review.html",
+    "mode": "original",
+    "features": [
+      "--ocr",
+      "中文图像识别",
+      "可搜索 PDF",
+      "文字导出",
+      "original",
+      "--no-crop"
+    ],
+    "engine": "本地 OCR",
+    "note": "自制的课堂观察记录是纯图片。使用 PP-OCRv5 移动版识别，在 PDF 内查找“阴影方向”，也可打开 text.txt 复制识别结果。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"07 PDF 与文字识别/inputs/observation.png\" --mode original --no-crop --ocr --output-dir 复现结果/案例28",
+    "args": [
+      "scan",
+      "07 PDF 与文字识别/inputs/observation.png",
+      "--mode",
+      "original",
+      "--no-crop",
+      "--ocr",
+      "--output-dir",
+      "复现结果/案例28"
+    ],
+    "seconds": 1.138,
+    "checked": 1,
+    "bytes": 97047,
+    "marks": 0,
+    "issues": [],
+    "lines": 15,
+    "times": []
+  },
+  {
+    "id": "29",
+    "group": 4,
+    "title": "混合 PDF 按页提取文字",
+    "source": "07 PDF 与文字识别/inputs/hybrid.pdf",
+    "sources": [
+      "07 PDF 与文字识别/inputs/hybrid.pdf"
+    ],
+    "preview": "07 PDF 与文字识别/inputs/hybrid.png",
+    "inputSize": "PDF · 2 页",
+    "images": [
+      "07 PDF 与文字识别/03 混合 PDF 按页提取文字/pages/001.png",
+      "07 PDF 与文字识别/03 混合 PDF 按页提取文字/pages/002.png"
+    ],
+    "sizes": [
+      "1200 × 841",
+      "1200 × 840"
+    ],
+    "main": "07 PDF 与文字识别/03 混合 PDF 按页提取文字/scan.pdf",
+    "folder": "07 PDF 与文字识别/03 混合 PDF 按页提取文字",
+    "extra": {
+      "提取文字": "07 PDF 与文字识别/03 混合 PDF 按页提取文字/text.txt"
+    },
+    "report": "07 PDF 与文字识别/03 混合 PDF 按页提取文字/report.json",
+    "review": "07 PDF 与文字识别/03 混合 PDF 按页提取文字/review.html",
+    "mode": "original",
+    "features": [
+      "--ocr",
+      "扫描版 PDF",
+      "原生 PDF",
+      "按页识别",
+      "搜索层",
+      "文字提取"
+    ],
+    "engine": "本地 OCR",
+    "note": "第 1 页是只有图像的影印页，自动识别后可检索“曝光与细节”。第 2 页原有文字和矢量图形，直接提取并保留原版式。对照报告中的 lines 与 source_text_lines 可区分两种路径。 影印页上的“分别”识别成了“分別”，请人工校对。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan \"07 PDF 与文字识别/inputs/hybrid.pdf\" --ocr --max-edge 1200 --output-dir 复现结果/案例29",
+    "args": [
+      "scan",
+      "07 PDF 与文字识别/inputs/hybrid.pdf",
+      "--ocr",
+      "--max-edge",
+      "1200",
+      "--output-dir",
+      "复现结果/案例29"
+    ],
+    "seconds": 0.7507,
+    "checked": 2,
+    "bytes": 153882,
+    "marks": 0,
+    "issues": [],
+    "lines": 24,
+    "times": []
+  },
+  {
+    "id": "30",
+    "group": 4,
+    "title": "图文混排与单页旋转",
+    "source": "07 PDF 与文字识别/inputs/sideways.png",
+    "sources": [
+      "07 PDF 与文字识别/inputs/sideways.png",
+      "07 PDF 与文字识别/inputs/mixed.json",
+      "07 PDF 与文字识别/inputs/checklist.pdf",
+      "07 PDF 与文字识别/inputs/lesson.pdf"
+    ],
+    "preview": "07 PDF 与文字识别/inputs/sideways.png",
+    "inputSize": "840 × 1200",
+    "images": [
+      "07 PDF 与文字识别/04 图文混排与单页旋转/pages/001.png",
+      "07 PDF 与文字识别/04 图文混排与单页旋转/pages/002.png",
+      "07 PDF 与文字识别/04 图文混排与单页旋转/pages/003.png",
+      "07 PDF 与文字识别/04 图文混排与单页旋转/pages/004.png",
+      "07 PDF 与文字识别/04 图文混排与单页旋转/pages/005.png"
+    ],
+    "sizes": [
+      "1200 × 840",
+      "1200 × 840",
+      "1200 × 840",
+      "1200 × 840",
+      "1200 × 840"
+    ],
+    "main": "07 PDF 与文字识别/04 图文混排与单页旋转/scan.pdf",
+    "folder": "07 PDF 与文字识别/04 图文混排与单页旋转",
+    "extra": {
+      "提取文字": "07 PDF 与文字识别/04 图文混排与单页旋转/text.txt"
+    },
+    "report": "07 PDF 与文字识别/04 图文混排与单页旋转/report.json",
+    "review": "07 PDF 与文字识别/04 图文混排与单页旋转/review.html",
+    "mode": "original",
+    "features": [
+      "--manifest",
+      "图文混排",
+      "复用与删页",
+      "rotation",
+      "单页旋转",
+      "--ocr",
+      "PDF 原页与图片混合识别"
+    ],
+    "engine": "本地 OCR",
+    "note": "两份 PDF 与一张侧转图片合为 5 页。首尾复用检查表，第 2、4 页取自讲义的第 1、3 页，只有第 3 页图片顺时针旋转 90 度并识别文字。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"07 PDF 与文字识别/inputs/mixed.json\" --ocr --max-edge 1200 --output-dir 复现结果/案例30",
+    "args": [
+      "scan",
+      "--manifest",
+      "07 PDF 与文字识别/inputs/mixed.json",
+      "--ocr",
+      "--max-edge",
+      "1200",
+      "--output-dir",
+      "复现结果/案例30"
+    ],
+    "seconds": 1.0036,
+    "checked": 5,
+    "bytes": 237212,
+    "marks": 0,
+    "issues": [],
+    "lines": 47,
+    "times": []
+  },
+  {
+    "id": "31",
+    "group": 4,
+    "title": "姓名遮盖与单行换字",
+    "source": "07 PDF 与文字识别/inputs/record.pdf",
+    "sources": [
+      "07 PDF 与文字识别/inputs/record.pdf",
+      "07 PDF 与文字识别/inputs/edited.json"
+    ],
+    "preview": "07 PDF 与文字识别/inputs/record.png",
+    "inputSize": "PDF · 1 页",
+    "images": [
+      "07 PDF 与文字识别/05 姓名遮盖与单行换字/pages/001.png"
+    ],
+    "sizes": [
+      "1200 × 840"
+    ],
+    "main": "07 PDF 与文字识别/05 姓名遮盖与单行换字/scan.pdf",
+    "folder": "07 PDF 与文字识别/05 姓名遮盖与单行换字",
+    "extra": {
+      "提取文字": "07 PDF 与文字识别/05 姓名遮盖与单行换字/text.txt"
+    },
+    "report": "07 PDF 与文字识别/05 姓名遮盖与单行换字/report.json",
+    "review": "07 PDF 与文字识别/05 姓名遮盖与单行换字/review.html",
+    "mode": "original",
+    "features": [
+      "--manifest",
+      "masks",
+      "text_edits",
+      "遮盖姓名与编号",
+      "单行换字",
+      "--ocr",
+      "编辑后识别"
+    ],
+    "engine": "本地 OCR",
+    "note": "示例姓名和编号均为虚构。两处留白遮盖姓名和编号，标题改为“光影实验公开版”。输出重新识别正文，旧姓名、编号和旧标题不再出现在搜索层或 text.txt 中。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" scan --manifest \"07 PDF 与文字识别/inputs/edited.json\" --ocr --max-edge 1200 --output-dir 复现结果/案例31",
+    "args": [
+      "scan",
+      "--manifest",
+      "07 PDF 与文字识别/inputs/edited.json",
+      "--ocr",
+      "--max-edge",
+      "1200",
+      "--output-dir",
+      "复现结果/案例31"
+    ],
+    "seconds": 1.1483,
+    "checked": 1,
+    "bytes": 74688,
+    "marks": 0,
+    "issues": [],
+    "lines": 11,
+    "times": []
+  },
+  {
+    "id": "32",
+    "group": 5,
+    "title": "按翻页提取整课讲义",
+    "source": "08 课堂录像与板书/lecture.mp4",
+    "sources": [
+      "08 课堂录像与板书/lecture.mp4",
+      "08 课堂录像与板书/lecture.png"
+    ],
+    "preview": "08 课堂录像与板书/lecture.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/01 按翻页提取整课讲义/pages/001.png",
+      "08 课堂录像与板书/01 按翻页提取整课讲义/pages/002.png",
+      "08 课堂录像与板书/01 按翻页提取整课讲义/pages/003.png"
+    ],
+    "sizes": [
+      "960 × 600",
+      "960 × 600",
+      "960 × 600"
+    ],
+    "main": "08 课堂录像与板书/01 按翻页提取整课讲义/scan.pdf",
+    "folder": "08 课堂录像与板书/01 按翻页提取整课讲义",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/01 按翻页提取整课讲义/video.json"
+    },
+    "report": "08 课堂录像与板书/01 按翻页提取整课讲义/report.json",
+    "review": "08 课堂录像与板书/01 按翻页提取整课讲义/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "按翻页分段",
+      "回翻去重",
+      "时间索引",
+      "默认灵敏度 normal"
+    ],
+    "engine": "CPU",
+    "note": "合成课件共 4 段，按第 1、2、3、1 页播放。默认模式跳过末尾的重复页，导出 3 页。可在 video.json 查到每页对应的时间。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/lecture.mp4\" --output-dir 复现结果/案例32",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/lecture.mp4",
+      "--output-dir",
+      "复现结果/案例32"
+    ],
+    "seconds": 0.9845,
+    "checked": 3,
+    "bytes": 281914,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      1.6667,
+      5.3333,
+      7.0
+    ]
+  },
+  {
+    "id": "33",
+    "group": 5,
+    "title": "保留回翻页",
+    "source": "08 课堂录像与板书/lecture.mp4",
+    "sources": [
+      "08 课堂录像与板书/lecture.mp4",
+      "08 课堂录像与板书/lecture.png"
+    ],
+    "preview": "08 课堂录像与板书/lecture.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/02 保留回翻页/pages/001.png",
+      "08 课堂录像与板书/02 保留回翻页/pages/002.png",
+      "08 课堂录像与板书/02 保留回翻页/pages/003.png",
+      "08 课堂录像与板书/02 保留回翻页/pages/004.png"
+    ],
+    "sizes": [
+      "960 × 600",
+      "960 × 600",
+      "960 × 600",
+      "960 × 600"
+    ],
+    "main": "08 课堂录像与板书/02 保留回翻页/scan.pdf",
+    "folder": "08 课堂录像与板书/02 保留回翻页",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/02 保留回翻页/video.json"
+    },
+    "report": "08 课堂录像与板书/02 保留回翻页/report.json",
+    "review": "08 课堂录像与板书/02 保留回翻页/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--keep-repeats",
+      "--sensitivity high"
+    ],
+    "engine": "CPU",
+    "note": "同一段录像启用高灵敏度和保留回翻，导出 4 页。最后一页回到“多帧配准”，对应录像第 11 秒。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/lecture.mp4\" --keep-repeats --sensitivity high --output-dir 复现结果/案例33",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/lecture.mp4",
+      "--keep-repeats",
+      "--sensitivity",
+      "high",
+      "--output-dir",
+      "复现结果/案例33"
+    ],
+    "seconds": 0.974,
+    "checked": 4,
+    "bytes": 374311,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      1.6667,
+      5.3333,
+      7.0,
+      11.0
+    ]
+  },
+  {
+    "id": "34",
+    "group": 5,
+    "title": "整课投影校正、融合与识别",
+    "source": "08 课堂录像与板书/lecture.mp4",
+    "sources": [
+      "08 课堂录像与板书/lecture.mp4",
+      "08 课堂录像与板书/lecture.png"
+    ],
+    "preview": "08 课堂录像与板书/lecture.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/03 整课投影校正、融合与识别/pages/001.png",
+      "08 课堂录像与板书/03 整课投影校正、融合与识别/pages/002.png",
+      "08 课堂录像与板书/03 整课投影校正、融合与识别/pages/003.png"
+    ],
+    "sizes": [
+      "889 × 497",
+      "889 × 497",
+      "889 × 497"
+    ],
+    "main": "08 课堂录像与板书/03 整课投影校正、融合与识别/scan.pdf",
+    "folder": "08 课堂录像与板书/03 整课投影校正、融合与识别",
+    "extra": {
+      "提取文字": "08 课堂录像与板书/03 整课投影校正、融合与识别/text.txt",
+      "录像时间与帧": "08 课堂录像与板书/03 整课投影校正、融合与识别/video.json"
+    },
+    "report": "08 课堂录像与板书/03 整课投影校正、融合与识别/report.json",
+    "review": "08 课堂录像与板书/03 整课投影校正、融合与识别/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--light",
+      "--fusion",
+      "--ocr",
+      "--ignore-footer",
+      "--sensitivity stable"
+    ],
+    "engine": "本地 OCR",
+    "note": "定位了 3 页投影的四角，依次融合 6、5、6 帧。PP-OCRv5 移动版识别了 28 行，第二页“异常”的“异”被识别成“異”，请对照原页。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/lecture.mp4\" --light --fusion --ignore-footer --sensitivity stable --ocr --output-dir 复现结果/案例34",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/lecture.mp4",
+      "--light",
+      "--fusion",
+      "--ignore-footer",
+      "--sensitivity",
+      "stable",
+      "--ocr",
+      "--output-dir",
+      "复现结果/案例34"
+    ],
+    "seconds": 5.5207,
+    "checked": 3,
+    "bytes": 256902,
+    "marks": 0,
+    "issues": [],
+    "lines": 28,
+    "times": [
+      1.1667,
+      5.3333,
+      7.0
+    ]
+  },
+  {
+    "id": "35",
+    "group": 5,
+    "title": "底栏干扰对照",
+    "source": "08 课堂录像与板书/footer.mp4",
+    "sources": [
+      "08 课堂录像与板书/footer.mp4",
+      "08 课堂录像与板书/footer.png"
+    ],
+    "preview": "08 课堂录像与板书/footer.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/04 底栏干扰对照/pages/001.png",
+      "08 课堂录像与板书/04 底栏干扰对照/pages/002.png",
+      "08 课堂录像与板书/04 底栏干扰对照/pages/003.png",
+      "08 课堂录像与板书/04 底栏干扰对照/pages/004.png"
+    ],
+    "sizes": [
+      "960 × 600",
+      "960 × 600",
+      "960 × 600",
+      "960 × 600"
+    ],
+    "main": "08 课堂录像与板书/04 底栏干扰对照/scan.pdf",
+    "folder": "08 课堂录像与板书/04 底栏干扰对照",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/04 底栏干扰对照/video.json"
+    },
+    "report": "08 课堂录像与板书/04 底栏干扰对照/report.json",
+    "review": "08 课堂录像与板书/04 底栏干扰对照/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--sensitivity low",
+      "底栏干扰"
+    ],
+    "engine": "CPU",
+    "note": "这段合成录像有 3 页课件。第一张的进度条短暂出现，即使使用低灵敏度也被当成一次翻页，实际导出 4 页。对比前两页可看到差异。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/footer.mp4\" --sensitivity low --output-dir 复现结果/案例35",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/footer.mp4",
+      "--sensitivity",
+      "low",
+      "--output-dir",
+      "复现结果/案例35"
+    ],
+    "seconds": 0.3643,
+    "checked": 4,
+    "bytes": 376727,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      0.6667,
+      1.6667,
+      4.0,
+      6.6667
+    ]
+  },
+  {
+    "id": "36",
+    "group": 5,
+    "title": "忽略底栏变化",
+    "source": "08 课堂录像与板书/footer.mp4",
+    "sources": [
+      "08 课堂录像与板书/footer.mp4",
+      "08 课堂录像与板书/footer.png"
+    ],
+    "preview": "08 课堂录像与板书/footer.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/05 忽略底栏变化/pages/001.png",
+      "08 课堂录像与板书/05 忽略底栏变化/pages/002.png",
+      "08 课堂录像与板书/05 忽略底栏变化/pages/003.png"
+    ],
+    "sizes": [
+      "960 × 600",
+      "960 × 600",
+      "960 × 600"
+    ],
+    "main": "08 课堂录像与板书/05 忽略底栏变化/scan.pdf",
+    "folder": "08 课堂录像与板书/05 忽略底栏变化",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/05 忽略底栏变化/video.json"
+    },
+    "report": "08 课堂录像与板书/05 忽略底栏变化/report.json",
+    "review": "08 课堂录像与板书/05 忽略底栏变化/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--sensitivity low",
+      "--ignore-footer"
+    ],
+    "engine": "CPU",
+    "note": "与底栏干扰样例使用同一段录像、同一灵敏度。排除底部 8% 的画面参与翻页检测后，准确分出 3 页。该开关不裁切导出图像。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/footer.mp4\" --sensitivity low --ignore-footer --output-dir 复现结果/案例36",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/footer.mp4",
+      "--sensitivity",
+      "low",
+      "--ignore-footer",
+      "--output-dir",
+      "复现结果/案例36"
+    ],
+    "seconds": 0.3373,
+    "checked": 3,
+    "bytes": 277806,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      0.6667,
+      4.0,
+      6.6667
+    ]
+  },
+  {
+    "id": "37",
+    "group": 5,
+    "title": "稳定档过滤短页",
+    "source": "08 课堂录像与板书/footer.mp4",
+    "sources": [
+      "08 课堂录像与板书/footer.mp4",
+      "08 课堂录像与板书/footer.png"
+    ],
+    "preview": "08 课堂录像与板书/footer.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/06 稳定档过滤短页/pages/001.png",
+      "08 课堂录像与板书/06 稳定档过滤短页/pages/002.png"
+    ],
+    "sizes": [
+      "960 × 600",
+      "960 × 600"
+    ],
+    "main": "08 课堂录像与板书/06 稳定档过滤短页/scan.pdf",
+    "folder": "08 课堂录像与板书/06 稳定档过滤短页",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/06 稳定档过滤短页/video.json"
+    },
+    "report": "08 课堂录像与板书/06 稳定档过滤短页/report.json",
+    "review": "08 课堂录像与板书/06 稳定档过滤短页/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--sensitivity stable",
+      "--ignore-footer"
+    ],
+    "engine": "CPU",
+    "note": "仍忽略底栏，改用稳定档后导出 2 页。“稳健融合”只停留约 1 秒，未达到 2 秒门槛。快速翻页时需核对是否漏页。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/footer.mp4\" --sensitivity stable --ignore-footer --output-dir 复现结果/案例37",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/footer.mp4",
+      "--sensitivity",
+      "stable",
+      "--ignore-footer",
+      "--output-dir",
+      "复现结果/案例37"
+    ],
+    "seconds": 0.3129,
+    "checked": 2,
+    "bytes": 189239,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      0.6667,
+      6.6667
+    ]
+  },
+  {
+    "id": "38",
+    "group": 5,
+    "title": "擦板前的板书留档",
+    "source": "08 课堂录像与板书/board.mp4",
+    "sources": [
+      "08 课堂录像与板书/board.mp4",
+      "08 课堂录像与板书/board.png"
+    ],
+    "preview": "08 课堂录像与板书/board.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/07 擦板前的板书留档/pages/001.png",
+      "08 课堂录像与板书/07 擦板前的板书留档/pages/002.png"
+    ],
+    "sizes": [
+      "400 × 240",
+      "400 × 240"
+    ],
+    "main": "08 课堂录像与板书/07 擦板前的板书留档/scan.pdf",
+    "folder": "08 课堂录像与板书/07 擦板前的板书留档",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/07 擦板前的板书留档/video.json"
+    },
+    "report": "08 课堂录像与板书/07 擦板前的板书留档/report.json",
+    "review": "08 课堂录像与板书/07 擦板前的板书留档/review.html",
+    "mode": "lecture",
+    "features": [
+      "lecture",
+      "--board",
+      "擦板前留档"
+    ],
+    "engine": "CPU",
+    "note": "固定机位的合成黑板录像在 3.50 秒擦板，保留了 3.25 秒和 6.67 秒两幅板书。第 1 页是擦除前的解题步骤，第 2 页是最后一次书写的内容。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" lecture \"08 课堂录像与板书/board.mp4\" --board --output-dir 复现结果/案例38",
+    "args": [
+      "lecture",
+      "08 课堂录像与板书/board.mp4",
+      "--board",
+      "--output-dir",
+      "复现结果/案例38"
+    ],
+    "seconds": 0.7189,
+    "checked": 2,
+    "bytes": 15198,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": [
+      3.25,
+      6.6667
+    ]
+  },
+  {
+    "id": "39",
+    "group": 5,
+    "title": "静态课件多帧融合",
+    "source": "08 课堂录像与板书/single.mp4",
+    "sources": [
+      "08 课堂录像与板书/single.mp4",
+      "08 课堂录像与板书/single.png"
+    ],
+    "preview": "08 课堂录像与板书/single.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/08 静态课件多帧融合/pages/001.png"
+    ],
+    "sizes": [
+      "640 × 360"
+    ],
+    "main": "08 课堂录像与板书/08 静态课件多帧融合/scan.pdf",
+    "folder": "08 课堂录像与板书/08 静态课件多帧融合",
+    "extra": {
+      "录像时间与帧": "08 课堂录像与板书/08 静态课件多帧融合/video.json",
+      "视频参考帧": "08 课堂录像与板书/08 静态课件多帧融合/reference.png"
+    },
+    "report": "08 课堂录像与板书/08 静态课件多帧融合/report.json",
+    "review": "08 课堂录像与板书/08 静态课件多帧融合/review.html",
+    "mode": "slide",
+    "features": [
+      "slide",
+      "--start",
+      "--duration",
+      "多帧对齐与融合"
+    ],
+    "engine": "CPU",
+    "note": "第 0.25 至 4.75 秒持续显示同一张课件。抽样 14 帧，实际采用 12 帧，按原尺寸融合成一页。可放大对照 reference.png 中的数字和公式。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" slide \"08 课堂录像与板书/single.mp4\" --start 0.25 --duration 4.5 --output-dir 复现结果/案例39",
+    "args": [
+      "slide",
+      "08 课堂录像与板书/single.mp4",
+      "--start",
+      "0.25",
+      "--duration",
+      "4.5",
+      "--output-dir",
+      "复现结果/案例39"
+    ],
+    "seconds": 0.7911,
+    "checked": 1,
+    "bytes": 37601,
+    "marks": 0,
+    "issues": [],
+    "lines": 0,
+    "times": []
+  },
+  {
+    "id": "40",
+    "group": 5,
+    "title": "单页投影校正与识别",
+    "source": "08 课堂录像与板书/lecture.mp4",
+    "sources": [
+      "08 课堂录像与板书/lecture.mp4",
+      "08 课堂录像与板书/lecture.png"
+    ],
+    "preview": "08 课堂录像与板书/lecture.png",
+    "inputSize": "MP4 · 本地录像",
+    "images": [
+      "08 课堂录像与板书/09 单页投影校正与识别/pages/001.png"
+    ],
+    "sizes": [
+      "889 × 497"
+    ],
+    "main": "08 课堂录像与板书/09 单页投影校正与识别/scan.pdf",
+    "folder": "08 课堂录像与板书/09 单页投影校正与识别",
+    "extra": {
+      "提取文字": "08 课堂录像与板书/09 单页投影校正与识别/text.txt",
+      "录像时间与帧": "08 课堂录像与板书/09 单页投影校正与识别/video.json",
+      "视频参考帧": "08 课堂录像与板书/09 单页投影校正与识别/reference.png"
+    },
+    "report": "08 课堂录像与板书/09 单页投影校正与识别/report.json",
+    "review": "08 课堂录像与板书/09 单页投影校正与识别/review.html",
+    "mode": "slide",
+    "features": [
+      "slide",
+      "--start",
+      "--duration",
+      "--light",
+      "--ocr"
+    ],
+    "engine": "本地 OCR",
+    "note": "截取第 0.5 至 2.5 秒的“多帧配准”页面，采用 6 帧，定位四角并校正透视。PP-OCRv5 移动版提取了 9 行文字，可对照 reference.png 复查。",
+    "cmd": "python \"$HOME/.agents/skills/neuvision-edu/scripts/teach.py\" slide \"08 课堂录像与板书/lecture.mp4\" --start 0.5 --duration 2 --light --ocr --output-dir 复现结果/案例40",
+    "args": [
+      "slide",
+      "08 课堂录像与板书/lecture.mp4",
+      "--start",
+      "0.5",
+      "--duration",
+      "2",
+      "--light",
+      "--ocr",
+      "--output-dir",
+      "复现结果/案例40"
+    ],
+    "seconds": 3.16,
+    "checked": 1,
+    "bytes": 78344,
+    "marks": 0,
+    "issues": [],
+    "lines": 9,
+    "times": []
+  }
+]

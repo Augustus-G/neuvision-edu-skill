@@ -1,0 +1,46 @@
+{
+  "segments": 4,
+  "times": [
+    {
+      "page": 1,
+      "start_s": 0.0,
+      "end_s": 2.75,
+      "captured_s": 1.6667,
+      "frame": 20,
+      "source_segment": 1,
+      "accepted_frames": 1,
+      "sample_frames": [
+        20
+      ]
+    },
+    {
+      "page": 2,
+      "start_s": 3.333,
+      "end_s": 5.75,
+      "captured_s": 5.3333,
+      "frame": 64,
+      "source_segment": 2,
+      "accepted_frames": 1,
+      "sample_frames": [
+        64
+      ]
+    },
+    {
+      "page": 3,
+      "start_s": 6.333,
+      "end_s": 8.75,
+      "captured_s": 7.0,
+      "frame": 84,
+      "source_segment": 3,
+      "accepted_frames": 1,
+      "sample_frames": [
+        84
+      ]
+    }
+  ],
+  "light": false,
+  "board": false,
+  "fusion": false,
+  "sensitivity": "normal",
+  "ignore_footer": false
+}

@@ -1,0 +1,49 @@
+{
+  "pages": [
+    {
+      "mode": "bw",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1060,
+        800
+      ],
+      "output_size_wh": [
+        1060,
+        800
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.0891
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [],
+  "page_workers": 1,
+  "seconds": 0.3734,
+  "verified_pages": 1,
+  "content_check": {
+    "status": "ok",
+    "checked": 1,
+    "total": 1,
+    "issues": [],
+    "seconds": 0.0101,
+    "message": "已逐页核对 1 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

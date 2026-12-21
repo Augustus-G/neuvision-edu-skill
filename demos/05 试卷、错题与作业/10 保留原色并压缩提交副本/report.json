@@ -1,0 +1,164 @@
+{
+  "pages": [
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        720,
+        960
+      ],
+      "output_size_wh": [
+        720,
+        960
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.0508
+    },
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        960,
+        720
+      ],
+      "output_size_wh": [
+        960,
+        720
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "image": "pages/002.png",
+      "page": 2,
+      "lines": [],
+      "seconds": 0.0363
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [],
+  "page_workers": 2,
+  "seconds": 0.5304,
+  "page_check": {
+    "count": 2,
+    "expected": 2,
+    "checked": 2,
+    "photos": 2,
+    "issues": [
+      {
+        "kind": "cropped",
+        "pages": [
+          1
+        ],
+        "capture": {
+          "code": "cropped",
+          "side": "左",
+          "box": [
+            0.0,
+            0.041666666666666664,
+            0.045,
+            0.20833333333333334
+          ],
+          "message": "左边有笔画，请检查是否截字"
+        },
+        "message": "第 1 页  ·  左边有笔画，请检查是否截字"
+      },
+      {
+        "kind": "cropped",
+        "pages": [
+          1
+        ],
+        "capture": {
+          "code": "cropped",
+          "side": "右",
+          "box": [
+            0.955,
+            0.5119047619047619,
+            1.0,
+            0.6785714285714286
+          ],
+          "message": "右边有笔画，请检查是否截字"
+        },
+        "message": "第 1 页  ·  右边有笔画，请检查是否截字"
+      },
+      {
+        "kind": "cropped",
+        "pages": [
+          2
+        ],
+        "capture": {
+          "code": "cropped",
+          "side": "上",
+          "box": [
+            0.0,
+            0.0,
+            0.16666666666666666,
+            0.045
+          ],
+          "message": "上边有笔画，请检查是否截字"
+        },
+        "message": "第 2 页  ·  上边有笔画，请检查是否截字"
+      },
+      {
+        "kind": "cropped",
+        "pages": [
+          2
+        ],
+        "capture": {
+          "code": "cropped",
+          "side": "左",
+          "box": [
+            0.0,
+            0.08928571428571429,
+            0.045,
+            0.25595238095238093
+          ],
+          "message": "左边有笔画，请检查是否截字"
+        },
+        "message": "第 2 页  ·  左边有笔画，请检查是否截字"
+      }
+    ]
+  },
+  "verified_pages": 2,
+  "submission": {
+    "created": true,
+    "bytes": 232504,
+    "limit_bytes": 250000,
+    "rasterized": false,
+    "verified_pages": 2,
+    "message": "提交副本已压缩，请放大核对小字、笔迹和公式。",
+    "pdf": "submission.pdf",
+    "jpeg_quality": 88
+  },
+  "content_check": {
+    "status": "ok",
+    "checked": 4,
+    "total": 4,
+    "issues": [],
+    "seconds": 0.0231,
+    "message": "已逐页核对 4 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [
+      1,
+      2
+    ],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

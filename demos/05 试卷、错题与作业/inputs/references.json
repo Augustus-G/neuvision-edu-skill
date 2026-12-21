@@ -1,0 +1,16 @@
+[
+  {
+    "path": "glare.png",
+    "mode": "color",
+    "crop": "none",
+    "glare_photos": [
+      "donor.png"
+    ]
+  },
+  {
+    "path": "math.png",
+    "mode": "exam_guard",
+    "crop": "none",
+    "blank": "blank.png"
+  }
+]

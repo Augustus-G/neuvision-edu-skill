@@ -1,0 +1,175 @@
+﻿NEUVision Edu v30　|　教学扫描功能演示
+
+一、从哪里开始
+
+双击“00 打开演示.html”。浏览器可直接查看，无需网络、Python 或 PowerPoint。
+按功能分类选择案例，也可以搜索“错题”“反光”“OCR”“--blank”等关键词。展开“配套文件与复现命令”可获取输入和运行方法。
+同尺寸图像可以滑动对照。多页成品通过页码切换，录像示例可播放原片，含时间索引的结果可定位取帧时刻。
+转发时请保留整套目录。外部来源和 GitHub 链接需要联网。
+
+二、建议演示顺序
+
+• 01、02、06、07、08　同一张练习卷，比较标准、公式保护、CPU 快扫、显卡快扫、高清精修五种模式。06 另有保留批改痕迹的讲评卷。
+• 09、10、11　对照空白试卷核对笔画、手动还原选区、逐页使用补拍图和空白卷。
+• 12、13　先自动切分四道题，再只选第 2、4 题，分别留 3 行和 6 行。切题功能不判断题目对错。
+• 14、15、16　发现漏页、重复与空白，生成受大小限制的提交副本，打开带原件和校验清单的草稿。
+• 03、04、05、17 至 26　普通扫描、灰度、黑白、板书、透视、旋转、指尖、展平和反光。先看 25 定位亮斑，再看 26 同一页用补拍修复。
+• 27 至 31　PDF 原生选页、图片 OCR、混合文本提取、多文件混排、个人信息遮盖及单行改字。
+• 32 至 40　整课翻页、回翻保留、底栏过滤、稳定档、投影校正、板书和同页多帧融合。录像只使用文字、几何图形与模拟板书。
+
+三、如何理解数据
+
+40 个实跑案例覆盖 scan、lecture、slide 三个入口及 11 种扫描模式，包括三个入口各自的全部功能参数。相近功能既有单项样例，也有组合对照。
+数据汇总.csv 适合用 Excel 查看。样例索引.json 记录相对路径、输入、成品、参数、时间与功能说明。
+01 至 04 文件夹保留原有四组。05 至 08 文件夹为新增案例，按功能排列，多个场景可能共用同一个输入文件。
+每个输出目录的 report.json、review.html 和 PDF 均来自实际运行。错题本的 pages 子目录另附直接从 workbook.pdf 渲染的预览。
+40 份主文件共 69 页。另有 2 份讲评卷、1 份提交副本，合计回读 73 页。回读只检查 PDF 与对应成品的一致性。请另行检查残笔、误擦、OCR 与页序。
+耗时按 report.json 的 seconds 字段记录，包含处理和导出，采用不同设备与单次运行条件，不适合直接作为性能排名。
+有些样例特意保留未纠正的现象，如作业缺页、底栏误分段、短页漏检和简繁文字差异，便于比较设置的影响。
+
+四、如何复现
+
+将 neuvision-edu 安装到用户目录的 .agents/skills/neuvision-edu 下。在本演示文件夹根目录打开 PowerShell 或 Bash，使用装好依赖的 Python 环境。
+安装说明 https://github.com/Augustus-G/neuvision-edu-skill/tree/9fa88e78838899ab403937068b0c4a7177353aba#安装
+基础环境
+python -m pip install "opencv-python>=4.10,<5" "numpy>=1.26,<3" "Pillow>=10,<13" "onnxruntime==1.22.1" "pypdfium2==5.15.2"
+
+01、07、08 需额外安装 torch 和 safetensors。07 和 08 在本机使用支持 CUDA 的 PyTorch，其中 08 的 detail_pass 为 cuda。
+28 至 31、34、40 的图像文字识别使用已配置的本地 PP-OCRv5 移动版。命令中的 --ocr 需要相应 OCR 环境才能识别图片。原生 PDF 可直接提取已有文字。
+查看演示无需安装任何模型。本资料夹未打包程序、模型或课设汇报 PPT。若要复现，需要自行准备相应依赖和权重。
+命令默认写入新的“复现结果”目录，每个案例使用独立子目录。再次运行同一项时请修改 --output-dir，避免覆盖已有成品。
+移动 16 号草稿时请复制整个 draft 文件夹。31 号隐私示例使用虚构信息，下发实际材料时只分享核对过的成品。
+
+五、来源
+
+四则运算练习卷用手写体模拟作答。光学练习、课程讲义、模拟纸张、补拍和板书均为自制教学样例。4 段课堂录像均为无人物的演示素材。
+三张实拍照片来自 Wikimedia Commons，原片经等比缩小并转为 PNG。保留了原有手写笔记和用手拿书的实拍照片。照片及对应的彩色扫描、手动拆页、灰度扫描、压缩版本采用 CC BY-SA 3.0 许可。
+三角函数笔记，Davblayn，Trigonometry notes.jpg
+https://commons.wikimedia.org/wiki/File:Trigonometry_notes.jpg
+双页笔记，Lewis Ronald，Notebook with english handwriting.jpg
+https://commons.wikimedia.org/wiki/File:Notebook_with_english_handwriting.jpg
+铅笔草图，Richard Rickert，Notebook diagram 5.jpg
+https://commons.wikimedia.org/wiki/File:Notebook_diagram_5.jpg
+许可链接 https://creativecommons.org/licenses/by-sa/3.0/
+
+六、逐项复现命令
+
+01　标准去手写
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "01 试卷去手写/worksheet.png" --no-crop --mode exam --review --output-dir 复现结果/案例01
+
+02　公式保护去手写
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "01 试卷去手写/worksheet.png" --no-crop --mode exam_guard --review --output-dir 复现结果/案例02
+
+03　三角函数笔记彩色扫描
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "02 彩色笔记扫描/notes.png" --no-crop --mode color --output-dir 复现结果/案例03
+
+04　手动四角拆分双页
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "03 双页拆分与校正/pages.json" --output-dir 复现结果/案例04
+
+05　铅笔草图灰度增强
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "04 铅笔草图增强/sketch.png" --no-crop --mode gray --output-dir 复现结果/案例05
+
+06　CPU 快扫与双份讲评卷
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/math.png" --mode exam_lite --companion --no-crop --review --output-dir 复现结果/案例06
+
+07　显卡快扫
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/math.png" --mode exam_accel --no-crop --review --output-dir 复现结果/案例07
+
+08　高清精修与显卡复查
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/math.png" --mode exam_detail --no-crop --review --output-dir 复现结果/案例08
+
+09　对照空白 PDF 恢复印刷线
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/math.png" --mode exam_guard --no-crop --blank "05 试卷、错题与作业/inputs/blank.pdf" --blank-page 1 --review --companion --output-dir 复现结果/案例09
+
+10　手动还原指定区域
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "05 试卷、错题与作业/inputs/restore.json" --output-dir 复现结果/案例10
+
+11　逐页指定两类参考图
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "05 试卷、错题与作业/inputs/references.json" --review --output-dir 复现结果/案例11
+
+12　自动切题生成 A4 练习册
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/optics.png" --mode original --no-crop --workbook --answer-lines 2 --output-dir 复现结果/案例12
+
+13　手选错题与逐题留行
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "05 试卷、错题与作业/inputs/choose.json" --workbook --answer-lines 4 --output-dir 复现结果/案例13
+
+14　缺页、重复页与空白页检查
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/page01.png" "05 试卷、错题与作业/inputs/page03.png" "05 试卷、错题与作业/inputs/page03.png" "05 试卷、错题与作业/inputs/page04.png" --mode color --no-crop --expected-pages 5 --check-pages --review --output-dir 复现结果/案例14
+
+15　保留原色并压缩提交副本
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "05 试卷、错题与作业/inputs/notes.png" "05 试卷、错题与作业/inputs/sketch.png" --mode original --no-crop --expected-pages 2 --submission-mb 0.25 --output-dir 复现结果/案例15
+
+16　从可移动草稿恢复扫描
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "05 试卷、错题与作业/inputs/draft/教学扫描.neuscan" --max-edge 1200 --check-pages --output-dir 复现结果/案例16
+
+17　自动裁边与透视校正
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/perspective.png" --mode color --output-dir 复现结果/案例17
+
+18　黑白打印
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/shadow.png" --mode bw --no-crop --output-dir 复现结果/案例18
+
+19　旋转与缩小
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/sideways.png" --mode original --no-crop --rotate 90 --max-edge 720 --output-dir 复现结果/案例19
+
+20　黑板照片反色
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/board.png" --mode board --no-crop --output-dir 复现结果/案例20
+
+21　清理页边指尖
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/margin.png" --mode color --no-crop --fingers --output-dir 复现结果/案例21
+
+22　保留页边原貌
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/margin.png" --mode color --no-crop --no-fingers --output-dir 复现结果/案例22
+
+23　弯曲书页展平
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/curved.png" --mode book --no-crop --output-dir 复现结果/案例23
+
+24　书脊检测与双页展平
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/spread.png" --mode book --no-crop --output-dir 复现结果/案例24
+
+25　拍摄质量与反光定位
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/glare.png" --mode color --no-crop --review --check-pages --output-dir 复现结果/案例25
+
+26　同页补拍减轻反光
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "06 扫描校正与书页/glare.png" --mode color --no-crop --glare-photo "06 扫描校正与书页/donor.png" --output-dir 复现结果/案例26
+
+27　PDF 选页与重排
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "07 PDF 与文字识别/inputs/lesson.pdf" --pdf-pages "3,1-2" --ocr --max-edge 1200 --output-dir 复现结果/案例27
+
+28　中文图片转可搜索 PDF
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "07 PDF 与文字识别/inputs/observation.png" --mode original --no-crop --ocr --output-dir 复现结果/案例28
+
+29　混合 PDF 按页提取文字
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan "07 PDF 与文字识别/inputs/hybrid.pdf" --ocr --max-edge 1200 --output-dir 复现结果/案例29
+
+30　图文混排与单页旋转
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "07 PDF 与文字识别/inputs/mixed.json" --ocr --max-edge 1200 --output-dir 复现结果/案例30
+
+31　姓名遮盖与单行换字
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" scan --manifest "07 PDF 与文字识别/inputs/edited.json" --ocr --max-edge 1200 --output-dir 复现结果/案例31
+
+32　按翻页提取整课讲义
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/lecture.mp4" --output-dir 复现结果/案例32
+
+33　保留回翻页
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/lecture.mp4" --keep-repeats --sensitivity high --output-dir 复现结果/案例33
+
+34　整课投影校正、融合与识别
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/lecture.mp4" --light --fusion --ignore-footer --sensitivity stable --ocr --output-dir 复现结果/案例34
+
+35　底栏干扰对照
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/footer.mp4" --sensitivity low --output-dir 复现结果/案例35
+
+36　忽略底栏变化
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/footer.mp4" --sensitivity low --ignore-footer --output-dir 复现结果/案例36
+
+37　稳定档过滤短页
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/footer.mp4" --sensitivity stable --ignore-footer --output-dir 复现结果/案例37
+
+38　擦板前的板书留档
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" lecture "08 课堂录像与板书/board.mp4" --board --output-dir 复现结果/案例38
+
+39　静态课件多帧融合
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" slide "08 课堂录像与板书/single.mp4" --start 0.25 --duration 4.5 --output-dir 复现结果/案例39
+
+40　单页投影校正与识别
+python "$HOME/.agents/skills/neuvision-edu/scripts/teach.py" slide "08 课堂录像与板书/lecture.mp4" --start 0.5 --duration 2 --light --ocr --output-dir 复现结果/案例40

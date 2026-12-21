@@ -1,0 +1,113 @@
+{
+  "pdf": "workbook.pdf",
+  "paper": "A4",
+  "answer_lines": 2,
+  "pages": 2,
+  "count": 4,
+  "questions": [
+    {
+      "question": 1,
+      "source_page": 1,
+      "source_index": 1,
+      "box": [
+        0.0,
+        0.10018382352941177,
+        1.0,
+        0.3290441176470588
+      ],
+      "answer_lines": 2,
+      "page": 1,
+      "printed_xywh": [
+        102,
+        262,
+        1450,
+        405
+      ],
+      "scale": 1.2083,
+      "regions": []
+    },
+    {
+      "question": 2,
+      "source_page": 1,
+      "source_index": 2,
+      "box": [
+        0.0,
+        0.3235294117647059,
+        1.0,
+        0.5523897058823529
+      ],
+      "answer_lines": 2,
+      "page": 1,
+      "printed_xywh": [
+        102,
+        883,
+        1450,
+        405
+      ],
+      "scale": 1.2083,
+      "regions": []
+    },
+    {
+      "question": 3,
+      "source_page": 1,
+      "source_index": 3,
+      "box": [
+        0.0,
+        0.546875,
+        1.0,
+        0.7757352941176471
+      ],
+      "answer_lines": 2,
+      "page": 1,
+      "printed_xywh": [
+        102,
+        1504,
+        1450,
+        405
+      ],
+      "scale": 1.2083,
+      "regions": []
+    },
+    {
+      "question": 4,
+      "source_page": 1,
+      "source_index": 4,
+      "box": [
+        0.0,
+        0.7702205882352942,
+        1.0,
+        0.8575367647058824
+      ],
+      "answer_lines": 2,
+      "page": 2,
+      "printed_xywh": [
+        102,
+        262,
+        1450,
+        156
+      ],
+      "scale": 1.2083,
+      "regions": []
+    }
+  ],
+  "warnings": [
+    "原卷第 1 页  请核对题干、图表和跨栏内容，复杂大题可能包含多个小问。"
+  ],
+  "source_reviews": [],
+  "content_check": {
+    "status": "ok",
+    "checked": 2,
+    "total": 2,
+    "issues": [],
+    "seconds": 0.2733,
+    "message": "已逐页核对 2 页次，未发现明显内容差异。"
+  },
+  "review_questions": [],
+  "seconds": 0.4837,
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

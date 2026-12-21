@@ -1,0 +1,102 @@
+{
+  "pages": [
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        840
+      ],
+      "output_size_wh": [
+        1200,
+        840
+      ],
+      "inverted": false,
+      "pdf_page": 3,
+      "pdf_native": true,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "source_text_lines": 8,
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.0576
+    },
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        840
+      ],
+      "output_size_wh": [
+        1200,
+        840
+      ],
+      "inverted": false,
+      "pdf_page": 1,
+      "pdf_native": true,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "source_text_lines": 8,
+      "image": "pages/002.png",
+      "page": 2,
+      "lines": [],
+      "seconds": 0.0486
+    },
+    {
+      "mode": "original",
+      "crop": "none",
+      "corners": null,
+      "warnings": [],
+      "input_size_wh": [
+        1200,
+        840
+      ],
+      "output_size_wh": [
+        1200,
+        840
+      ],
+      "inverted": false,
+      "pdf_page": 2,
+      "pdf_native": true,
+      "rotation": 0,
+      "corners_normalized": null,
+      "masks": [],
+      "source_text_lines": 8,
+      "image": "pages/003.png",
+      "page": 3,
+      "lines": [],
+      "seconds": 0.0472
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 1200,
+  "ocr_requested": true,
+  "ocr_model": null,
+  "line_count": 24,
+  "warnings": [],
+  "page_workers": 3,
+  "seconds": 0.1406,
+  "verified_pages": 3,
+  "content_check": {
+    "status": "ok",
+    "checked": 3,
+    "total": 3,
+    "issues": [],
+    "seconds": 0.0192,
+    "message": "已逐页核对 3 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}

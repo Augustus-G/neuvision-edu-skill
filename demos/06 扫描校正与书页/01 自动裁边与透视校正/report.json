@@ -1,0 +1,83 @@
+{
+  "pages": [
+    {
+      "mode": "color",
+      "crop": "auto",
+      "corners": [
+        [
+          247.61111450195312,
+          79.66152954101562
+        ],
+        [
+          1210.5,
+          160.601318359375
+        ],
+        [
+          1305.388916015625,
+          927.9728393554688
+        ],
+        [
+          73.38888549804688,
+          982.4515380859375
+        ]
+      ],
+      "warnings": [],
+      "input_size_wh": [
+        1400,
+        1060
+      ],
+      "output_size_wh": [
+        1234,
+        920
+      ],
+      "inverted": false,
+      "rotation": 0,
+      "corners_normalized": [
+        [
+          0.1769915042901738,
+          0.07522335178566159
+        ],
+        [
+          0.8652609006433166,
+          0.15165374727042022
+        ],
+        [
+          0.9330871451148142,
+          0.8762727472667315
+        ],
+        [
+          0.05245810257187053,
+          0.9277162777015463
+        ]
+      ],
+      "masks": [],
+      "image": "pages/001.png",
+      "page": 1,
+      "lines": [],
+      "seconds": 0.1463
+    }
+  ],
+  "pdf": "scan.pdf",
+  "max_edge": 2400,
+  "ocr_requested": false,
+  "ocr_model": null,
+  "line_count": 0,
+  "warnings": [],
+  "page_workers": 1,
+  "seconds": 0.4294,
+  "verified_pages": 1,
+  "content_check": {
+    "status": "ok",
+    "checked": 1,
+    "total": 1,
+    "issues": [],
+    "seconds": 0.0156,
+    "message": "已逐页核对 1 页次，未发现明显内容差异。"
+  },
+  "review_sheet": {
+    "file": "review.html",
+    "pages": [],
+    "suspected_erasures": 0,
+    "weak_ocr_lines": 0
+  }
+}
